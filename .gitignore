@@ -1,0 +1,4 @@
+  .venv/
+  reteco_data/
+  RETECO/
+  __pycache__/
