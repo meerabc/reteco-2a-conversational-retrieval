@@ -1,4 +1,6 @@
-  .venv/
-  reteco_data/
-  RETECO/
-  __pycache__/
+.venv/
+reteco_data/
+RETECO/
+__pycache__/
+results/baseline/*.zip
+results/baseline/baselines_official/
