@@ -20,8 +20,8 @@ Status labels used for interpretations:
 - A separate scorer (`score.py`) with `check_baseline.py` reproduces every official number exactly.
 - Macro nDCG@10 over the four domains: turn only, train .1311 and dev .1381. With history, train .3143 and dev .2835.
 - Evidence: `notebooks/01_official_bm25_baseline.ipynb`, `screenshots/01_baseline_results.png`, `results/scorer_check_output.txt`, `results/baseline/summary.json`.
-- Observation: recall@100 of BM25 with history is about .76, while its nDCG@10 is about .28. Many relevant documents are retrieved but ranked too low.
-- HYPOTHESIS: reranking the top 100 has large headroom. Not yet tested.
+- Observation: on the pooled train and dev turns, recall@100 of BM25 with history is .788 (macro) while its nDCG@10 is .307. Many relevant documents are retrieved but ranked too low (see section 6).
+- HYPOTHESIS: a reranker can recover part of the gap between nDCG@10 and the oracle ceiling measured in section 6. The headroom is measured; whether a real reranker captures it is not yet tested.
 
 ## 2. Dense retrieval (Qwen3-Embedding-0.6B)
 Setup: sentence-transformers, fp16 on a T4 GPU. Query prompt: "Instruct: Given a web search query, retrieve relevant passages that answer the query\nQuery:". Documents get no prompt. Maximum sequence length 1024 for documents and 2048 for queries. Cosine similarity, top 100 per query. Queries are built exactly as in the official baseline. A first run on drones only (notebook 02) preceded the four-domain run (notebook 04). All 16 run files have topics x 100 lines, and the drones numbers of the two runs are identical.
