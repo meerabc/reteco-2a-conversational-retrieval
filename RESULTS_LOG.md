@@ -115,8 +115,26 @@ Findings:
 - Added names are not the cause of the loss (below 1% clear inventions); the loss comes from information being dropped.
 - Not tested: rewriting for BM25; other prompts or larger models. Decision: no further prompt versions for now, because reranking addresses a larger gap.
 
-## 6. Open research items
-- Reranking of the top 100 candidates.
+## 6. Reranking headroom (candidate lists)
+Measured with `headroom.py` on the pooled train and dev turns, macro over the four domains. recall@100 is the share of gold documents inside the top 100. The oracle nDCG@10 is the score a perfect reordering of the same 100 documents would reach; it is an upper bound, not an estimate of what a reranker achieves. Evidence: `headroom.py`, `results/headroom.txt`.
+
+| Candidate list | recall@100 | nDCG@10 | oracle nDCG@10 |
+|---|---|---|---|
+| BM25 turn only | .5356 | .1331 | .5670 |
+| Dense turn only | .7567 | .2777 | .7779 |
+| Hybrid k=60 turn only | .7476 | .2252 | .7707 |
+| BM25 +history | .7880 | .3072 | .8147 |
+| Dense +history | .9335 | .4026 | .9429 |
+| Hybrid k=60 +history | .9266 | .3777 | .9376 |
+
+Findings:
+- Measured: for dense with history, almost all gold documents are inside the top 100 (recall .9335), but nDCG@10 is only .4026, so the main gap is ordering, not finding documents.
+- Measured: pasted history raises dense recall@100 from .7567 to .9335.
+- Hybrid has slightly lower recall and oracle than dense alone, so dense with history is used as the candidate list for reranking.
+
+## 7. Open research items
+- Reranking of the dense +history top 100 with Qwen3-Reranker-0.6B; larger reranker if it helps.
+- Weighted fusion tuned on train only; rewriting for BM25 (rewrites already exist).
 - Ablation table (BM25, dense, hybrid, rewriting, reranking) with per-domain and turn-depth analysis and failure analysis.
 - Registration for the January 2027 evaluation phase.
 - Rule for the final report: every number must be copied from a committed result file.
