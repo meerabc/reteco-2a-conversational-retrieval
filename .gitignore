@@ -3,4 +3,4 @@ reteco_data/
 RETECO/
 __pycache__/
 results/baseline/*.zip
-results/baseline/baselines_official/
+results/baseline/baselines_official/results/dense4/
