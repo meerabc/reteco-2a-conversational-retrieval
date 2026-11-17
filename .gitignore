@@ -5,3 +5,4 @@ __pycache__/
 results/baseline/*.zip
 results/baseline/baselines_official/
 results/dense4/
+results/hybrid_rrf_k*/
