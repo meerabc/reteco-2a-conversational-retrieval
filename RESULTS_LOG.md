@@ -88,8 +88,34 @@ Findings:
 - Dev-only results change sign between cells (for example drones turn only: dev +.075, pooled -.019), which illustrates the noise of small dev sets.
 - Decision: fusion work stops here. The remaining headroom is in query rewriting and reranking.
 
-## 5. Open research items
-- LLM query rewriting into standalone queries, evaluated with BM25 and dense.
+## 5. LLM query rewriting (Qwen3-4B-Instruct-2507, prompt v1)
+Setup: Qwen/Qwen3-4B-Instruct-2507 (Apache-2.0), fp16, greedy decoding, at most 100 new tokens. The model sees only the current question and the conversation history, and writes one standalone search query. Turn 1 of each conversation has no history and keeps its original query. 444 train turns were rewritten (median 19 words, maximum 40; none empty). Prompt v1 is stored verbatim in `results/rewrites/qwen3-4b-v1_train.json`. Only the train split was used; dev was not scored. Evidence: `notebooks/05_query_rewriting.ipynb`, `screenshots/05a_rewrite_vs_baselines.png`, `screenshots/05b_rewrite_plus_history.png`.
+
+Audit of added names: 14 of 444 rewrites (3.2%) contain a capitalized word that appears in neither the question nor the history. Most are harmless expansions (for example "US" to "United States"). About 2 look like real inventions ("Bostick v. United States", "Amin Jumblatt"), and a few additions are plausible but unverified. The audit catches only capitalized words.
+
+Dense retrieval on train, macro nDCG@10 over four domains:
+
+| Query | nDCG@10 |
+|---|---|
+| Turn only | .2931 |
+| Rewrite v1 | .3301 |
+| +History (pasted) | .4230 |
+| Rewrite v1 + history | .4258 |
+
+Paired differences, 95% cluster-bootstrap CI (macro):
+- Rewrite v1 minus +history: -.0928 [-.1224, -.0648]. Excludes 0 in drones, law and politics; medicalsciences is borderline (-.037 [-.079, +.002]).
+- Rewrite v1 minus turn only: +.0371 [+.0167, +.0582]. Excludes 0 in law and politics only.
+- Rewrite v1 + history minus +history: +.0028 [-.0033, +.0090]. All four domain intervals contain 0.
+
+Findings:
+- TESTED: for dense retrieval, a v1 rewrite alone is worse than the pasted history, and it is better than the bare question.
+- TESTED: adding the v1 rewrite to the pasted history gives no detectable gain.
+- The earlier hypothesis that rewriting helps dense retrieval more than a pasted history is refuted for prompt v1.
+- CONSISTENT WITH: the pasted history contains earlier answers written from the same gold documents, so it carries content words that match them, while a short rewrite drops that information. Not tested directly.
+- Added names are not the cause of the loss (below 1% clear inventions); the loss comes from information being dropped.
+- Not tested: rewriting for BM25; other prompts or larger models. Decision: no further prompt versions for now, because reranking addresses a larger gap.
+
+## 6. Open research items
 - Reranking of the top 100 candidates.
 - Ablation table (BM25, dense, hybrid, rewriting, reranking) with per-domain and turn-depth analysis and failure analysis.
 - Registration for the January 2027 evaluation phase.

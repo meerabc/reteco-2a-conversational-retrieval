@@ -1,0 +1,2838 @@
+{
+ "model": "Qwen/Qwen3-4B-Instruct-2507",
+ "prompt": "Below is a conversation history and the user's current question.\nRewrite the current question as ONE self-contained search query that can be understood without the conversation.\nInclude the key topic words from the conversation that the question depends on.\nDo not answer the question. Output only the rewritten query.\n\nConversation history:\n{history}\n\nCurrent question: {query}\n\nRewritten query:",
+ "decoding": "greedy, max_new_tokens=100",
+ "split": "train",
+ "rewrites": {
+  "ex_3025_turn_1": {
+   "query": "In FPV drone motors, why is lubrication only used inside the bearings and not on the more exposed rotor parts?",
+   "rewrite": "In FPV drone motors, why is lubrication only used inside the bearings and not on the more exposed rotor parts?",
+   "rewritten": false
+  },
+  "ex_3025_turn_2": {
+   "query": "Is it really that easy for dirt to get in and mess things up if there's oil on those parts?",
+   "rewrite": "Can dust and dirt easily enter FPV drone motor bearings if oil is applied to the exposed rotor parts?",
+   "rewritten": true
+  },
+  "ex_3025_turn_3": {
+   "query": "Is that factory grease really that important for keeping the bearings from wearing out fast?",
+   "rewrite": "Why is factory grease so important for preventing FPV drone motor bearings from wearing out quickly?",
+   "rewritten": true
+  },
+  "ex_3025_turn_4": {
+   "query": "How much does the way these motors are built affect whether you can use lube on the outside parts?",
+   "rewrite": "How does the design of FPV drone motors, specifically the sealed bearings and exposed rotor parts, affect the safety and effectiveness of applying lubricant to external rotor components?",
+   "rewritten": true
+  },
+  "ex_2915_turn_1": {
+   "query": "In battery setups, does connecting batteries in series change the total mAh capacity or does it stay the same?",
+   "rewrite": "In battery setups, does connecting batteries in series change the total mAh capacity or does it stay the same?",
+   "rewritten": false
+  },
+  "ex_2915_turn_2": {
+   "query": "If I hook up three 7.4V batteries in series for 22.2V, does the total mAh stay the same as just one of them?",
+   "rewrite": "Does connecting three 7.4V batteries in series to make 22.2V change the total mAh capacity compared to a single 7.4V battery?",
+   "rewritten": true
+  },
+  "ex_2915_turn_3": {
+   "query": "What if I want both more voltage and more mAh—can you actually set up batteries to get both at once?",
+   "rewrite": "Can batteries be connected in a way to increase both voltage and mAh capacity simultaneously?",
+   "rewritten": true
+  },
+  "ex_2915_turn_4": {
+   "query": "What actually happens if the voltages aren’t matched—could that damage the batteries?",
+   "rewrite": "What happens if battery voltages aren't matched during connection and could it damage the batteries?",
+   "rewritten": true
+  },
+  "ex_2913_turn_1": {
+   "query": "In modern warfare, how do commercial drones still work effectively even when signal jamming is being used against them?",
+   "rewrite": "In modern warfare, how do commercial drones still work effectively even when signal jamming is being used against them?",
+   "rewritten": false
+  },
+  "ex_2913_turn_2": {
+   "query": "Are there actually any rules stopping armies from using jammers like that in a war zone?",
+   "rewrite": "Are there international laws or regulations prohibiting armies from using signal jammers in war zones?",
+   "rewritten": true
+  },
+  "ex_2913_turn_3": {
+   "query": "If a drone just keeps flying its route after losing signal, does jamming even stop it from reaching its target?",
+   "rewrite": "Can jamming stop a drone from reaching its target if it continues flying on a pre-set route after losing signal?",
+   "rewritten": true
+  },
+  "ex_2913_turn_4": {
+   "query": "What actually makes it tough for the military to use those big jammers out in the field?",
+   "rewrite": "What makes it tough for the military to deploy large-scale jammers in real-world field operations?",
+   "rewritten": true
+  },
+  "ex_2913_turn_5": {
+   "query": "I wonder if jamming from farther away actually works, or does distance make it a lot less effective?",
+   "rewrite": "Does jamming drones from a distance actually work, or does distance significantly reduce its effectiveness?",
+   "rewritten": true
+  },
+  "ex_2913_turn_6": {
+   "query": "Do those custom setups actually make it harder to jam them than the usual store-bought drones?",
+   "rewrite": "How do custom drone setups differ from store-bought drones in terms of resistance to jamming?",
+   "rewritten": true
+  },
+  "ex_2811_turn_1": {
+   "query": "In ExpressLRS receivers, what makes using SPI at high speeds better than using UART for communication?",
+   "rewrite": "In ExpressLRS receivers, what makes using SPI at high speeds better than using UART for communication?",
+   "rewritten": false
+  },
+  "ex_2811_turn_2": {
+   "query": "Is adding that extra chip for UART control making things slower or less responsive at all?",
+   "rewrite": "Does the additional microcontroller required for UART control in ExpressLRS receivers slow down or reduce responsiveness compared to SPI communication?",
+   "rewritten": true
+  },
+  "ex_2811_turn_3": {
+   "query": "Is hitting those faster update rates really that important for ExpressLRS, or could UART-only modules keep up?",
+   "rewrite": "Is faster update rate essential for ExpressLRS, or can UART-only modules maintain adequate performance?",
+   "rewritten": true
+  },
+  "ex_2811_turn_4": {
+   "query": "How different is it to hook up an SPI receiver versus a UART one on a flight controller?",
+   "rewrite": "What are the key differences between connecting an SPI receiver and a UART receiver to a flight controller?",
+   "rewritten": true
+  },
+  "ex_2787_turn_1": {
+   "query": "Regarding drone signal reception, does moving just the antenna outside help as much as relocating the whole receiver or transmitter?",
+   "rewrite": "Regarding drone signal reception, does moving just the antenna outside help as much as relocating the whole receiver or transmitter?",
+   "rewritten": false
+  },
+  "ex_2787_turn_2": {
+   "query": "Is there anything you can add to goggles with built-in receivers to boost the signal indoors?",
+   "rewrite": "What can be added to goggles with built-in receivers to improve drone signal reception indoors?",
+   "rewritten": true
+  },
+  "ex_2787_turn_3": {
+   "query": "Would running a long cable from the outside receiver to the goggles work, or are there downsides to that?",
+   "rewrite": "Would running a long cable from an outside receiver to goggles have significant downsides for drone signal reception?",
+   "rewritten": true
+  },
+  "ex_2787_turn_4": {
+   "query": "How do you figure out the best spot outside to put the receiver and antenna for the strongest signal inside?",
+   "rewrite": "What is the best outdoor location to place a drone receiver and antenna to achieve the strongest signal inside?",
+   "rewritten": true
+  },
+  "ex_2782_turn_1": {
+   "query": "In FPV drone video, does using an action camera affect latency or video quality when sending the feed over standard radio links?",
+   "rewrite": "In FPV drone video, does using an action camera affect latency or video quality when sending the feed over standard radio links?",
+   "rewritten": false
+  },
+  "ex_2782_turn_2": {
+   "query": "Is the video from HD FPV setups usually clear enough for computer vision stuff in real time?",
+   "rewrite": "Is HD FPV video clear enough for real-time computer vision applications?",
+   "rewritten": true
+  },
+  "ex_2782_turn_3": {
+   "query": "What is it about FPV cameras that lets them send video so much faster than action cams?",
+   "rewrite": "What features in FPV cameras allow them to transmit video with significantly lower latency compared to action cameras?",
+   "rewritten": true
+  },
+  "ex_2728_turn_1": {
+   "query": "In MINI F7 flight controllers, how does using pit mode with the VTX switch help stop the VTX from overheating when the drone isn’t flying?",
+   "rewrite": "In MINI F7 flight controllers, how does using pit mode with the VTX switch help stop the VTX from overheating when the drone isn’t flying?",
+   "rewritten": false
+  },
+  "ex_2728_turn_2": {
+   "query": "Oh, is SBUS just for controlling the drone, not for video signals on this board?",
+   "rewrite": "Is SBUS used only for drone control or does it also handle video signals on a MINI F7 flight controller?",
+   "rewritten": true
+  },
+  "ex_2728_turn_3": {
+   "query": "Can you actually turn the VTX on or off from Betaflight with that switch, or how does that work?",
+   "rewrite": "How does the VTX on-off function work with the VTX switch on Betaflight flight controllers?",
+   "rewritten": true
+  },
+  "ex_2728_turn_4": {
+   "query": "Why can't you just use that VTX switch to swap between different cameras or video systems?",
+   "rewrite": "Why can't the VTX switch on a MINI F7 flight controller be used to switch between different cameras or video systems?",
+   "rewritten": true
+  },
+  "ex_2728_turn_5": {
+   "query": "Is pit mode basically just lowering the VTX power so it doesn’t mess with other pilots nearby?",
+   "rewrite": "What is pit mode on a MINI F7 flight controller, and how does it reduce VTX power to prevent interference with other pilots?",
+   "rewritten": true
+  },
+  "ex_2707_turn_1": {
+   "query": "In drone flying, how do modern controllers stop two Cetus X drones from interfering with each other when flown together?",
+   "rewrite": "In drone flying, how do modern controllers stop two Cetus X drones from interfering with each other when flown together?",
+   "rewritten": false
+  },
+  "ex_2707_turn_2": {
+   "query": "Is there a limit to how many video channels you can actually use at once on those goggles?",
+   "rewrite": "What is the maximum number of video channels that can be used simultaneously on Cetus X drone goggles?",
+   "rewritten": true
+  },
+  "ex_2707_turn_3": {
+   "query": "Is it easier to change the VTX channel right on the drone, or do you pretty much have to use Betaflight for that?",
+   "rewrite": "Can you change the VTX channel directly on the drone without using Betaflight?",
+   "rewritten": true
+  },
+  "ex_2707_turn_4": {
+   "query": "Do you happen to know which stick combo actually gets you into that menu on the Cetus X controller?",
+   "rewrite": "What stick combination accesses the VTX channel settings menu on the Cetus X drone controller?",
+   "rewritten": true
+  },
+  "ex_2707_turn_5": {
+   "query": "Once you pick a new channel in the OSD, does it save automatically or do you have to do something extra?",
+   "rewrite": "Does changing the VTX channel in the Betaflight OSD on the Cetus X controller save automatically or do you need to take additional steps to confirm the change?",
+   "rewritten": true
+  },
+  "ex_2707_turn_6": {
+   "query": "How come the drones can’t just pick their own channels automatically to avoid messing with each other?",
+   "rewrite": "Why can't drones automatically select their own channels to avoid interfering with each other?",
+   "rewritten": true
+  },
+  "ex_2707_turn_7": {
+   "query": "If you mess with the band or power settings too, does that help keep the video feeds separate?",
+   "rewrite": "Does adjusting the video band or power settings help keep FPV drone video feeds separate and prevent interference when flying multiple Cetus X drones?",
+   "rewritten": true
+  },
+  "ex_2707_turn_8": {
+   "query": "Is it just picking up the strongest signal, or how do the goggles know which drone to lock onto?",
+   "rewrite": "How do FPV goggles determine which drone's video signal to lock onto when multiple drones are transmitting on similar channels?",
+   "rewritten": true
+  },
+  "ex_2707_turn_9": {
+   "query": "Is that little bit of packet loss even noticeable when you're just flying around for fun?",
+   "rewrite": "Is packet loss noticeable in drone video feeds during casual flying?",
+   "rewritten": true
+  },
+  "ex_2685_turn_1": {
+   "query": "In exporting KML from QGIS to DJI Pilot 2, where should I add altitude values so the file imports correctly?",
+   "rewrite": "In exporting KML from QGIS to DJI Pilot 2, where should I add altitude values so the file imports correctly?",
+   "rewritten": false
+  },
+  "ex_2685_turn_2": {
+   "query": "Is there an easy way to tweak a script so it can handle a bunch of KML files at once for DJI Pilot 2?",
+   "rewrite": "How can I modify a script to process multiple KML files at once for DJI Pilot 2?",
+   "rewritten": true
+  },
+  "ex_2685_turn_3": {
+   "query": "Hey, do polygons need to be drawn as closed shapes for DJI Pilot 2 to read them right?",
+   "rewrite": "Do polygons need to be closed shapes for DJI Pilot 2 to import them correctly?",
+   "rewritten": true
+  },
+  "ex_2648_turn_1": {
+   "query": "In RC planes, are standard 3-pin servo plugs reliable for frequent use, or should I look for sturdier connectors for things like cameras?",
+   "rewrite": "In RC planes, are standard 3-pin servo plugs reliable for frequent use, or should I look for sturdier connectors for things like cameras?",
+   "rewritten": false
+  },
+  "ex_2648_turn_2": {
+   "query": "Wouldn't those big connectors like XT60 or XT90 just get knocked loose in a crash?",
+   "rewrite": "Are XT60 and XT90 connectors likely to get knocked loose in an RC plane crash?",
+   "rewritten": true
+  },
+  "ex_2648_turn_3": {
+   "query": "Is it pretty standard for people to stick with XT60 and XT90, or do folks use other connectors a lot too?",
+   "rewrite": "What is the most common type of connector used in RC planes for battery connections, and do people commonly use XT60 or XT90 connectors or other alternatives?",
+   "rewritten": true
+  },
+  "ex_2648_turn_4": {
+   "query": "I wonder if using connectors makes it messier or actually helps keep things tidy compared to just soldering everything?",
+   "rewrite": "Compare soldering to using connectors in RC planes for cleanliness and organization of wiring",
+   "rewritten": true
+  },
+  "ex_2648_turn_5": {
+   "query": "Why would someone pick bullet connectors over XT60s between the motor and ESC?",
+   "rewrite": "Why would someone choose bullet connectors over XT60 connectors between the motor and ESC in RC planes?",
+   "rewritten": true
+  },
+  "ex_2648_turn_6": {
+   "query": "Is there a reason some people swear by crimped connectors instead of just soldering everything straight on?",
+   "rewrite": "What are the advantages of crimped connectors over straight soldering in RC planes and other hobbyist electronics?",
+   "rewritten": true
+  },
+  "ex_2648_turn_7": {
+   "query": "How do people usually deal with connectors getting loose or wiggling around in cramped builds?",
+   "rewrite": "How do people secure connectors in cramped RC builds to prevent them from getting loose or wiggling?",
+   "rewritten": true
+  },
+  "ex_2632_turn_1": {
+   "query": "In RC airplane design, are there ways to get glider-like efficiency and endurance without going over a 4.5 ft wingspan?",
+   "rewrite": "In RC airplane design, are there ways to get glider-like efficiency and endurance without going over a 4.5 ft wingspan?",
+   "rewritten": false
+  },
+  "ex_2632_turn_2": {
+   "query": "What happens if you try to beef up the structure for a 10 lb plane—does that make tandem wings less practical than just going with a longer wing?",
+   "rewrite": "How does strengthening the structure of a 10 lb RC airplane affect the practicality of tandem wings compared to a longer single wing?",
+   "rewritten": true
+  },
+  "ex_2632_turn_3": {
+   "query": "Is there a sweet spot for chord length and aspect ratio that actually works for endurance with my size limits?",
+   "rewrite": "What is the optimal chord length and aspect ratio for maximizing endurance in RC airplanes within size and weight constraints?",
+   "rewritten": true
+  },
+  "ex_2616_turn_1": {
+   "query": "In BLHeli_32 ESCs, have all versions always supported bidirectional rotation, or was that added in later updates?",
+   "rewrite": "In BLHeli_32 ESCs, have all versions always supported bidirectional rotation, or was that added in later updates?",
+   "rewritten": false
+  },
+  "ex_2616_turn_2": {
+   "query": "But could some ESCs still have hardware quirks that stop bidirectional rotation from working right, even with the right firmware?",
+   "rewrite": "Do BLHeli_32 ESCs have hardware quirks that prevent bidirectional rotation from working properly even with firmware version 32.7.0 or later?",
+   "rewritten": true
+  },
+  "ex_2616_turn_3": {
+   "query": "Is it possible some ESCs just can't do 3D mode at all, even if the firmware supports it?",
+   "rewrite": "Can some ESCs not support 3D mode even when running BLHeli_32 firmware that supports it?",
+   "rewritten": true
+  },
+  "ex_2616_turn_4": {
+   "query": "Is there an easy way to double-check if an ESC actually supports bidirectional rotation before buying it?",
+   "rewrite": "How can I easily verify if an ESC supports bidirectional rotation before purchasing it?",
+   "rewritten": true
+  },
+  "ex_2582_turn_1": {
+   "query": "In Part 107 drone rules, are you allowed to wear glasses to keep visual line-of-sight, or only use your unaided eyes?",
+   "rewrite": "In Part 107 drone rules, are you allowed to wear glasses to keep visual line-of-sight, or only use your unaided eyes?",
+   "rewritten": false
+  },
+  "ex_2582_turn_2": {
+   "query": "So even if I'm wearing my glasses, I still have to be able to see the drone myself the whole time, right?",
+   "rewrite": "Are glasses allowed under Part 107 drone rules as long as you can maintain visual line-of-sight with the drone?",
+   "rewritten": true
+  },
+  "ex_2582_turn_3": {
+   "query": "What actually counts as a visual aid they don’t allow, then?",
+   "rewrite": "What visual aids are not allowed under Part 107 drone rules?",
+   "rewritten": true
+  },
+  "ex_2575_turn_1": {
+   "query": "In pilot training, what are VFR Sectional Charts and how do pilots use them when flying by visual rules?",
+   "rewrite": "In pilot training, what are VFR Sectional Charts and how do pilots use them when flying by visual rules?",
+   "rewritten": false
+  },
+  "ex_2575_turn_2": {
+   "query": "Do they actually ask about those VFR charts on the drone pilot test?",
+   "rewrite": "Do VFR Sectional Charts appear on the drone pilot test?",
+   "rewritten": true
+  },
+  "ex_2575_turn_3": {
+   "query": "Is there a reason it’s so important to get comfortable reading those charts before taking the test?",
+   "rewrite": "Why is it important to be comfortable reading VFR Sectional Charts before taking the drone pilot test?",
+   "rewritten": true
+  },
+  "ex_2566_turn_1": {
+   "query": "In drone regulations, if you have a Part 107 certificate, can you still fly some drones just for fun under recreational rules?",
+   "rewrite": "In drone regulations, if you have a Part 107 certificate, can you still fly some drones just for fun under recreational rules?",
+   "rewritten": false
+  },
+  "ex_2566_turn_2": {
+   "query": "What rules do you actually have to stick to if you're just flying for fun?",
+   "rewrite": "What are the specific rules you must follow when flying drones for fun under recreational rules?",
+   "rewritten": true
+  },
+  "ex_2566_turn_3": {
+   "query": "What about the kind of drone—does it matter if it has a camera or not for flying just for fun?",
+   "rewrite": "Does it matter if a drone has a camera when flying for fun under recreational rules?",
+   "rewritten": true
+  },
+  "ex_2526_turn_1": {
+   "query": "In Mars helicopter design, how does using two coaxial rotors with smaller blades affect efficiency and design choices?",
+   "rewrite": "In Mars helicopter design, how does using two coaxial rotors with smaller blades affect efficiency and design choices?",
+   "rewritten": false
+  },
+  "ex_2526_turn_2": {
+   "query": "Does skipping the tail rotor actually save much power overall, or does the coaxial setup use it up anyway?",
+   "rewrite": "Does skipping the tail rotor in a coaxial rotor Mars helicopter save significant power or is the power consumption offset by rotor interference?",
+   "rewritten": true
+  },
+  "ex_2526_turn_3": {
+   "query": "Oh, does making the rotors overlap just help keep the helicopter smaller, even if it’s not the most power-efficient?",
+   "rewrite": "How does rotor overlap in a Mars helicopter affect size and power efficiency?",
+   "rewritten": true
+  },
+  "ex_2523_turn_1": {
+   "query": "In paramotor design, how can I figure out if my 18x7\" propeller and DLE 55RA engine will give me enough thrust using online calculators?",
+   "rewrite": "In paramotor design, how can I figure out if my 18x7\" propeller and DLE 55RA engine will give me enough thrust using online calculators?",
+   "rewritten": false
+  },
+  "ex_2523_turn_2": {
+   "query": "I’m curious—would adding the duct make it noticeably heavier or slower than just using an open prop?",
+   "rewrite": "Impact of adding a duct to a paramotor propeller on overall weight and speed compared to an open propeller",
+   "rewritten": true
+  },
+  "ex_2523_turn_3": {
+   "query": "Wait, does that mean I should expect way less thrust with the duct, even if the engine’s the same?",
+   "rewrite": "Does adding a duct to a paramotor propeller reduce thrust even if the engine power remains the same?",
+   "rewritten": true
+  },
+  "ex_2492_turn_1": {
+   "query": "In building a 450mm drone, what are the pros and cons of using an all-in-one flight controller versus separate components?",
+   "rewrite": "In building a 450mm drone, what are the pros and cons of using an all-in-one flight controller versus separate components?",
+   "rewritten": false
+  },
+  "ex_2492_turn_2": {
+   "query": "Is there an easy way to figure out what amp rating I actually need for my ESCs with this setup?",
+   "rewrite": "What amp rating do I need for ESCs in a 450mm drone with a separate flight controller and ESC stack setup?",
+   "rewritten": true
+  },
+  "ex_2492_turn_3": {
+   "query": "Is there a standard size for those mounting holes, or does it change depending on the frame?",
+   "rewrite": "What is the standard size for mounting holes on drone flight controller and ESC frames, and does it vary by frame type?",
+   "rewritten": true
+  },
+  "ex_2492_turn_4": {
+   "query": "How do I know if my flight controller can actually handle the voltage from those batteries?",
+   "rewrite": "How do I know if my flight controller can handle the voltage from my drone batteries?",
+   "rewritten": true
+  },
+  "ex_2488_turn_1": {
+   "query": "In multirotor designs, what happens if you mount the motors at different heights—does it really help with airflow between the rotors?",
+   "rewrite": "In multirotor designs, what happens if you mount the motors at different heights—does it really help with airflow between the rotors?",
+   "rewritten": false
+  },
+  "ex_2488_turn_2": {
+   "query": "Would raising the back motors actually let those props cut through cleaner air when you're flying forward?",
+   "rewrite": "Does raising the back motors in a multirotor drone allow the rear propellers to cut through cleaner air during forward flight?",
+   "rewritten": true
+  },
+  "ex_2488_turn_3": {
+   "query": "Does changing the motor heights mess with how the rotors interact with each other's airflow?",
+   "rewrite": "How does changing motor heights affect rotor airflow interaction in multirotor drones?",
+   "rewritten": true
+  },
+  "ex_2466_turn_1": {
+   "query": "In BLHeli ESCs, how is the reverse function different from the way car ESCs handle braking and reverse speed?",
+   "rewrite": "In BLHeli ESCs, how is the reverse function different from the way car ESCs handle braking and reverse speed?",
+   "rewritten": false
+  },
+  "ex_2466_turn_2": {
+   "query": "Is there anything special you have to set up on the ESC itself to get that bidirectional control working?",
+   "rewrite": "What settings are required on a BLHeli ESC to enable bidirectional control mode?",
+   "rewritten": true
+  },
+  "ex_2466_turn_3": {
+   "query": "Oh, so with 3D mode on, can you just plug it into a regular PWM receiver and get full reverse and forward?",
+   "rewrite": "Can BLHeli ESCs in 3D mode operate with a regular PWM receiver for full forward and reverse control without additional setup?",
+   "rewritten": true
+  },
+  "ex_2466_turn_4": {
+   "query": "Is the throttle feel any different with PWM compared to when you use DSHOT for this?",
+   "rewrite": "How does the throttle feel differ between PWM and DSHOT when using BLHeli ESCs in bidirectional mode?",
+   "rewritten": true
+  },
+  "ex_2358_turn_1": {
+   "query": "In multispectral imagery, how can I tell which band comes first in a RedEdge MX orthomosaic—like, is it always blue?",
+   "rewrite": "In multispectral imagery, how can I tell which band comes first in a RedEdge MX orthomosaic—like, is it always blue?",
+   "rewritten": false
+  },
+  "ex_2358_turn_2": {
+   "query": "Is it trickier to spot which band is which on the DJI images since they aren’t labeled like the RedEdge ones?",
+   "rewrite": "How does band identification differ in DJI multispectral imagery compared to RedEdge MX, and are the bands labeled similarly?",
+   "rewritten": true
+  },
+  "ex_2358_turn_3": {
+   "query": "If you tweak the band setup in Camera Calibration, does that actually change what you see in the Raster Calculator?",
+   "rewrite": "Does adjusting the band setup in Camera Calibration affect the output when using the Raster Calculator in multispectral imagery?",
+   "rewritten": true
+  },
+  "ex_2357_turn_1": {
+   "query": "In DJI Mini 2 photos, are there hidden metadata tags that most photo viewers don’t show, and how can people access them?",
+   "rewrite": "In DJI Mini 2 photos, are there hidden metadata tags that most photo viewers don’t show, and how can people access them?",
+   "rewritten": false
+  },
+  "ex_2357_turn_2": {
+   "query": "Do you know which GPS details actually get saved in the Mini 2’s photo files, and how close they are to real-time data?",
+   "rewrite": "What GPS details are saved in DJI Mini 2 photo files and how accurate are they compared to real-time flight data?",
+   "rewritten": true
+  },
+  "ex_2357_turn_3": {
+   "query": "Oh, besides the GPS stuff, does it also save things like the gimbal angle or camera tilt in the photo file?",
+   "rewrite": "Does the DJI Mini 2 save gimbal angle or camera tilt data in the photo file metadata?",
+   "rewritten": true
+  },
+  "ex_2276_turn_1": {
+   "query": "In helicopter aerodynamics, why can't we just use the standard lift formula for airplane wings to figure out how much lift a rotor blade makes?",
+   "rewrite": "In helicopter aerodynamics, why can't we just use the standard lift formula for airplane wings to figure out how much lift a rotor blade makes?",
+   "rewritten": false
+  },
+  "ex_2276_turn_2": {
+   "query": "Is it that you have to figure out the lift at each point along the blade and then add it all up?",
+   "rewrite": "How is lift calculated at each point along a helicopter rotor blade and then summed to determine total lift?",
+   "rewritten": true
+  },
+  "ex_2276_turn_3": {
+   "query": "Would adding more blades always boost the total lift, or is there more to it than just multiplying?",
+   "rewrite": "Does adding more blades to a helicopter always increase total lift, or are there other factors that affect lift production beyond simply multiplying blade count?",
+   "rewritten": true
+  },
+  "ex_2276_turn_4": {
+   "query": "Is the size of the whole rotor disk what really sets how much lift you can get overall?",
+   "rewrite": "What determines the total lift capacity of a helicopter rotor system — is it the size of the rotor disk or the number of blades?",
+   "rewritten": true
+  },
+  "ex_2276_turn_5": {
+   "query": "How does figuring out the power needed for the rotor actually tie in with how much energy the blades give to the air?",
+   "rewrite": "How does rotor power requirement relate to the energy transferred by helicopter blades to the air?",
+   "rewritten": true
+  },
+  "ex_2232_turn_1": {
+   "query": "In using a BMP280 as an altimeter for a CanSat, what’s the smallest altitude change it can actually detect during descent?",
+   "rewrite": "In using a BMP280 as an altimeter for a CanSat, what’s the smallest altitude change it can actually detect during descent?",
+   "rewritten": false
+  },
+  "ex_2232_turn_2": {
+   "query": "Is it better to have just one hole or a bunch spaced around the can for the pressure readings?",
+   "rewrite": "What is the difference between having one hole versus multiple spaced holes for pressure sensing in a CanSat?",
+   "rewritten": true
+  },
+  "ex_2232_turn_3": {
+   "query": "What happens if you make those holes bigger or smaller—does it change how fast or accurately the sensor picks up altitude drops?",
+   "rewrite": "How does the size of the holes affect the speed and accuracy of altitude drop detection in a CanSat using a BMP280 pressure sensor?",
+   "rewritten": true
+  },
+  "ex_2232_turn_4": {
+   "query": "I wonder how long you’d want to average those readings before it starts lagging behind the real altitude changes?",
+   "rewrite": "How long should BMP280 altitude readings be averaged to avoid lag during rapid descent?",
+   "rewritten": true
+  },
+  "ex_2209_turn_1": {
+   "query": "In DJI Fly App availability, why did DJI remove it from the Play Store because of Google's new app requirements?",
+   "rewrite": "In DJI Fly App availability, why did DJI remove it from the Play Store because of Google's new app requirements?",
+   "rewritten": false
+  },
+  "ex_2209_turn_2": {
+   "query": "But what happens if someone tries to get the app from another app store—does it still work the same way?",
+   "rewrite": "Does the DJI Fly App work the same on other app stores despite the Google AAB format issue?",
+   "rewritten": true
+  },
+  "ex_2209_turn_3": {
+   "query": "Did DJI ever explain to users why they suddenly had to sideload the app instead of just updating it normally?",
+   "rewrite": "Why did DJI suddenly have to require users to sideload the DJI Fly app instead of updating it normally?",
+   "rewritten": true
+  },
+  "ex_2209_turn_4": {
+   "query": "Is it a lot more complicated to install the app this way compared to just grabbing it from the Play Store?",
+   "rewrite": "Is sideloading the DJI Fly App from the official website more complicated than downloading it directly from the Google Play Store?",
+   "rewritten": true
+  },
+  "ex_2188_turn_1": {
+   "query": "In using the Mavic Mini 2, are there any good third-party ways to use VR goggles for first-person flying, and what are the trade-offs?",
+   "rewrite": "In using the Mavic Mini 2, are there any good third-party ways to use VR goggles for first-person flying, and what are the trade-offs?",
+   "rewritten": false
+  },
+  "ex_2188_turn_2": {
+   "query": "Why doesn’t it work with the official DJI FPV goggles and controllers, anyway?",
+   "rewrite": "Why doesn't the Mavic Mini 2 work with official DJI FPV goggles and controllers?",
+   "rewritten": true
+  },
+  "ex_2188_turn_3": {
+   "query": "I wonder if the price of the official FPV gear kind of rules it out for most school projects?",
+   "rewrite": "Does the high cost of official DJI FPV gear make it impractical for most school projects?",
+   "rewritten": true
+  },
+  "ex_112551_turn_1": {
+   "query": "In police encounters, how do courts decide if someone is actually being detained when officers say they're not but won't let them leave?",
+   "rewrite": "In police encounters, how do courts decide if someone is actually being detained when officers say they're not but won't let them leave?",
+   "rewritten": false
+  },
+  "ex_112551_turn_2": {
+   "query": "What exactly did the Supreme Court say in the Bostick case about when a police stop counts as a detention?",
+   "rewrite": "What did the Supreme Court say in the Bostick v. United States case about when a police stop constitutes a detention?",
+   "rewritten": true
+  },
+  "ex_112551_turn_3": {
+   "query": "Why does it matter if you actually ask the officer if you’re free to go?",
+   "rewrite": "Why does it matter if a person asks an officer if they are free to go in determining whether a police stop constitutes a detention?",
+   "rewritten": true
+  },
+  "ex_112551_turn_4": {
+   "query": "What actually happens if nobody ever asks if they can leave and the cops don’t say either way?",
+   "rewrite": "What happens if police never ask if a person can leave and don't say whether they are free to go?",
+   "rewritten": true
+  },
+  "ex_111040_turn_1": {
+   "query": "In ownership disputes over valuable items with no paperwork, does the law usually assume the person holding it owns it?",
+   "rewrite": "In ownership disputes over valuable items with no paperwork, does the law usually assume the person holding it owns it?",
+   "rewritten": false
+  },
+  "ex_111040_turn_2": {
+   "query": "But if Sue really thinks it’s hers, what would she actually need to show for anyone to take her claim seriously?",
+   "rewrite": "What evidence would Sue need to provide to strengthen her claim of ownership over a valuable item in the absence of paperwork?",
+   "rewritten": true
+  },
+  "ex_111040_turn_3": {
+   "query": "What happens if courts just always side with whoever's holding the thing, even when nobody has proof?",
+   "rewrite": "What happens if courts always side with the person holding an item even when there is no proof of ownership?",
+   "rewritten": true
+  },
+  "ex_110915_turn_1": {
+   "query": "In Trump's lawsuits, do his legal filings actually explain how he comes up with those huge dollar amounts for damages?",
+   "rewrite": "In Trump's lawsuits, do his legal filings actually explain how he comes up with those huge dollar amounts for damages?",
+   "rewritten": false
+  },
+  "ex_110915_turn_2": {
+   "query": "Why do they think their reputation is worth billions when the settlements end up so much lower?",
+   "rewrite": "How do lawyers and plaintiffs justify claiming billions in damages for reputation harm when actual settlements are significantly lower?",
+   "rewritten": true
+  },
+  "ex_110915_turn_3": {
+   "query": "Do his lawsuits ever spell out how losing business or future deals is supposed to add up to those billions?",
+   "rewrite": "How do Trump's lawsuits calculate lost business or future deals to justify billion-dollar damage claims?",
+   "rewritten": true
+  },
+  "ex_110915_turn_4": {
+   "query": "I wonder if he actually uses those huge numbers to try to scare the media off during election season?",
+   "rewrite": "Do Trump's huge damage claims in lawsuits serve as a strategy to intimidate the media and scare them off during election season?",
+   "rewritten": true
+  },
+  "ex_110845_turn_1": {
+   "query": "In international humanitarian law, when do the rules apply to military actions even if there’s no official war declaration?",
+   "rewrite": "In international humanitarian law, when do the rules apply to military actions even if there’s no official war declaration?",
+   "rewritten": false
+  },
+  "ex_110845_turn_2": {
+   "query": "Would those rules mean you have to call off an attack if civilians might just give away your position?",
+   "rewrite": "Do international humanitarian law rules require calling off an attack if civilians might inadvertently reveal your position?",
+   "rewritten": true
+  },
+  "ex_110845_turn_3": {
+   "query": "But is there ever a situation where civilians lose that protection, like if they might accidentally give away a secret mission?",
+   "rewrite": "When do civilians lose protection under international humanitarian law if they might accidentally give away a secret military mission?",
+   "rewritten": true
+  },
+  "ex_110845_turn_4": {
+   "query": "What happens if someone kills civilians just to keep a mission secret—is that always illegal under these rules?",
+   "rewrite": "Is it always illegal to kill civilians solely to protect a secret military mission under international humanitarian law?",
+   "rewritten": true
+  },
+  "ex_110845_turn_5": {
+   "query": "How strict are those rules when it comes to something like a fishing boat just being in the wrong spot?",
+   "rewrite": "How strict are international humanitarian law rules when it comes to targeting a fishing boat that is simply in the wrong location?",
+   "rewritten": true
+  },
+  "ex_110845_turn_6": {
+   "query": "Is it still considered a war crime if the military says their own rules allowed it?",
+   "rewrite": "Is it still considered a war crime if military forces claim their own rules allowed an attack on civilians?",
+   "rewritten": true
+  },
+  "ex_110845_turn_7": {
+   "query": "What happens if other armies have done the same thing before—does that ever make it okay under the law?",
+   "rewrite": "Does it become legal to attack civilians if other armies have previously done the same thing under international humanitarian law?",
+   "rewritten": true
+  },
+  "ex_110845_turn_8": {
+   "query": "I wonder if just being able to spot a mission is enough for someone to lose that civilian protection?",
+   "rewrite": "Does merely being able to spot a military mission constitute a loss of civilian protection under international humanitarian law?",
+   "rewritten": true
+  },
+  "ex_110704_turn_1": {
+   "query": "In legal mistakes, what happens if a lawyer pays the wrong person because they misidentify someone, even after being told otherwise?",
+   "rewrite": "In legal mistakes, what happens if a lawyer pays the wrong person because they misidentify someone, even after being told otherwise?",
+   "rewritten": false
+  },
+  "ex_110704_turn_2": {
+   "query": "I wonder if Mr Frisby could actually get that £2,000 back from Lord Biskerton, since there wasn't a real contract?",
+   "rewrite": "Can Mr Frisby get £2,000 back from Lord Biskerton if there was no real contract due to a legal mistake in misidentification?",
+   "rewritten": true
+  },
+  "ex_110704_turn_3": {
+   "query": "But what happens if Lord Biskerton already spent the money and can't pay it back—who ends up stuck with the loss?",
+   "rewrite": "What happens if the recipient of a mistaken payment has already spent the money and cannot repay it—who bears the loss in a legal mistake scenario?",
+   "rewritten": true
+  },
+  "ex_110704_turn_4": {
+   "query": "Is it possible for Mr Frisby to actually get those shares back, since his money was used to buy them?",
+   "rewrite": "Can Mr Frisby get his shares back if his money was mistakenly used to buy them and no real contract existed?",
+   "rewritten": true
+  },
+  "ex_110422_turn_1": {
+   "query": "In Washington state law, is there an official way to define or describe who counts as 'visibly Caucasian'?",
+   "rewrite": "In Washington state law, is there an official way to define or describe who counts as 'visibly Caucasian'?",
+   "rewritten": false
+  },
+  "ex_110422_turn_2": {
+   "query": "Do they get any kind of official training for making those calls, or is it just up to each person?",
+   "rewrite": "Does Washington state have official training programs for personnel making visibility or racial appearance determinations in official applications?",
+   "rewritten": true
+  },
+  "ex_110422_turn_3": {
+   "query": "Is the driver’s license photo basically the main thing they use to decide, or do they ever look at anything else?",
+   "rewrite": "What other sources do agencies use besides a driver’s license photo when determining if someone is visibly Caucasian in Washington state?",
+   "rewritten": true
+  },
+  "ex_110422_turn_4": {
+   "query": "How can just one person’s opinion overrule what someone says about their own background like that?",
+   "rewrite": "How can a single person's subjective judgment overrule an individual's self-reported background information in official identification processes?",
+   "rewritten": true
+  },
+  "ex_110422_turn_5": {
+   "query": "Is there any kind of explanation they have to give if they decide someone’s race isn’t what the person says?",
+   "rewrite": "Does Washington state require agencies to provide an explanation when they determine that a person’s race does not match their self-reported background based on a photo or other documentation?",
+   "rewritten": true
+  },
+  "ex_110356_turn_1": {
+   "query": "In copyright inheritance, how is ownership different when a single author's work is passed to many heirs versus when several people wrote it together?",
+   "rewrite": "In copyright inheritance, how is ownership different when a single author's work is passed to many heirs versus when several people wrote it together?",
+   "rewritten": false
+  },
+  "ex_110356_turn_2": {
+   "query": "Can any one of the heirs just license their part of the copyright on their own, or do they all have to agree first?",
+   "rewrite": "Can an heir license their portion of a jointly inherited copyright without the consent of the other heirs?",
+   "rewritten": true
+  },
+  "ex_110356_turn_3": {
+   "query": "Is it any different from how people share rights to a house or land in England?",
+   "rewrite": "How is copyright inheritance and sharing of rights similar to or different from sharing ownership of a house or land in England?",
+   "rewritten": true
+  },
+  "ex_110356_turn_4": {
+   "query": "And when money comes in from the copyright, do they all get the same amount or does it depend on their share?",
+   "rewrite": "How is copyright income distributed among heirs when the work was created by a single author versus multiple co-authors?",
+   "rewritten": true
+  },
+  "ex_110334_turn_1": {
+   "query": "In California construction projects, how is a subcontractor's lien amount decided if their work was redone due to quality issues?",
+   "rewrite": "In California construction projects, how is a subcontractor's lien amount decided if their work was redone due to quality issues?",
+   "rewritten": false
+  },
+  "ex_110334_turn_2": {
+   "query": "Are there certain mistakes in the paperwork that can get a lien thrown out, even if there's a payment fight going on?",
+   "rewrite": "What paperwork mistakes in California construction can lead to a lien being dismissed, even when a payment dispute is ongoing?",
+   "rewritten": true
+  },
+  "ex_110334_turn_3": {
+   "query": "What happens if A messes up the lien timing or notice—does that make their claim worthless even if they weren't paid?",
+   "rewrite": "What happens if a subcontractor misses the lien filing deadline or fails to serve proper notice—does that make their lien claim worthless even if they weren't paid in California?",
+   "rewritten": true
+  },
+  "ex_110323_turn_1": {
+   "query": "Regarding double jeopardy in the P. Diddy case, could he still be tried for a specific assault or rape after a RICO acquittal?",
+   "rewrite": "Regarding double jeopardy in the P. Diddy case, could he still be tried for a specific assault or rape after a RICO acquittal?",
+   "rewritten": false
+  },
+  "ex_110323_turn_2": {
+   "query": "Wait, if they never mentioned a specific assault in the RICO trial, could he still face charges for one later?",
+   "rewrite": "Can P. Diddy still be charged with specific assault if it was not mentioned in the RICO trial?",
+   "rewritten": true
+  },
+  "ex_110323_turn_3": {
+   "query": "What if prosecutors find new incidents that weren’t mentioned in the first RICO case—can they still go after him for those?",
+   "rewrite": "Can prosecutors pursue charges for new incidents of assault or rape that were not mentioned in the original RICO case?",
+   "rewritten": true
+  },
+  "ex_110323_turn_4": {
+   "query": "Then if new victims come forward later, does that open up a whole new case?",
+   "rewrite": "Can new victims coming forward later lead to a new criminal case against P. Diddy for assault or rape, even if those incidents were not part of the original RICO trial?",
+   "rewritten": true
+  },
+  "ex_109957_turn_1": {
+   "query": "In California law, what exactly has to happen for a group to be officially called an 'unlawful assembly'?",
+   "rewrite": "In California law, what exactly has to happen for a group to be officially called an 'unlawful assembly'?",
+   "rewritten": false
+  },
+  "ex_109957_turn_2": {
+   "query": "How is a riot actually different from an unlawful assembly, legally speaking?",
+   "rewrite": "How is a riot different from an unlawful assembly in California law?",
+   "rewritten": true
+  },
+  "ex_109957_turn_3": {
+   "query": "What actually has to happen for someone to get charged just for not leaving after the police say it’s an unlawful assembly?",
+   "rewrite": "What must happen for someone to be charged with remaining after police declare an unlawful assembly in California?",
+   "rewritten": true
+  },
+  "ex_109957_turn_4": {
+   "query": "What kind of proof do they actually need to show you were part of it, if you didn’t do anything violent?",
+   "rewrite": "What evidence do law enforcement need to prove someone was part of an unlawful assembly in California without any violent activity occurring?",
+   "rewritten": true
+  },
+  "ex_109957_turn_5": {
+   "query": "Is there a specific process cops have to follow before things go from an unlawful assembly to calling it a riot?",
+   "rewrite": "What is the specific process police must follow to escalate an unlawful assembly to a riot under California law?",
+   "rewritten": true
+  },
+  "ex_109956_turn_1": {
+   "query": "In UK computer law, could using plain language prompts to trick an AI ever count as doing something unauthorized?",
+   "rewrite": "In UK computer law, could using plain language prompts to trick an AI ever count as doing something unauthorized?",
+   "rewritten": false
+  },
+  "ex_109956_turn_2": {
+   "query": "Oh, so it doesn’t matter what kind of software it is—prompt injection could still count as misuse?",
+   "rewrite": "Does prompt injection constitute misuse in UK computer law regardless of the type of software involved?",
+   "rewritten": true
+  },
+  "ex_109956_turn_3": {
+   "query": "What if the person knows they're not supposed to do it—does that make it more serious legally?",
+   "rewrite": "Does knowing they are not supposed to use prompt injection make it more serious under UK computer law?",
+   "rewritten": true
+  },
+  "ex_109956_turn_4": {
+   "query": "What happens if someone just writes those instructions in a public post, but never touches the system themselves?",
+   "rewrite": "What happens if someone publishes prompts in a public post without interacting with the AI system or bypassing any code-based restrictions?",
+   "rewritten": true
+  },
+  "ex_108628_turn_1": {
+   "query": "In Nintendo's Switch policies, could a US court actually allow them to permanently disable your device just for breaking the terms of service?",
+   "rewrite": "In Nintendo's Switch policies, could a US court actually allow them to permanently disable your device just for breaking the terms of service?",
+   "rewritten": false
+  },
+  "ex_108628_turn_2": {
+   "query": "Is there actually a specific law that would stop Nintendo from doing something like that?",
+   "rewrite": "Is there a specific law that prevents companies like Nintendo from permanently disabling consumer devices for violating terms of service?",
+   "rewritten": true
+  },
+  "ex_108628_turn_3": {
+   "query": "Oh, does having that forced arbitration thing actually make it harder for people to fight back if Nintendo bricks their Switch?",
+   "rewrite": "Does forced arbitration make it harder for users to challenge Nintendo's decision to brick their Switch device?",
+   "rewritten": true
+  },
+  "ex_108628_turn_4": {
+   "query": "What actually makes a court decide if a term like that goes too far?",
+   "rewrite": "What factors do courts consider to determine if a term allowing device disabling violates fair contract practices or consumer protection laws?",
+   "rewritten": true
+  },
+  "ex_108628_turn_5": {
+   "query": "How do judges even figure out if bricking someone’s Switch is way too harsh compared to what Nintendo actually lost?",
+   "rewrite": "How do judges determine if permanently bricking a Switch is unconscionable compared to Nintendo's actual losses?",
+   "rewritten": true
+  },
+  "ex_108628_turn_6": {
+   "query": "But what if someone else broke the rules on your Switch without you knowing—would that still count against you?",
+   "rewrite": "Does a Nintendo Switch terms of service penalty for someone else breaking the rules on the device count against the user who didn't know or authorize the violation?",
+   "rewritten": true
+  },
+  "ex_108545_turn_1": {
+   "query": "In judicial opinions, how do judges decide which cases to cite when stating legal principles everyone already knows?",
+   "rewrite": "In judicial opinions, how do judges decide which cases to cite when stating legal principles everyone already knows?",
+   "rewritten": false
+  },
+  "ex_108545_turn_2": {
+   "query": "Is there a reason judges usually quote other cases instead of just pointing to the actual law or Constitution?",
+   "rewrite": "Why do judges cite other legal cases instead of directly referencing the Constitution or established laws?",
+   "rewritten": true
+  },
+  "ex_108545_turn_3": {
+   "query": "Is it just about showing the rule still stands, or is there more to it when they pick a recent case?",
+   "rewrite": "What additional factors besides showing a legal rule still stands influence judges' decisions when selecting recent cases for citation?",
+   "rewritten": true
+  },
+  "ex_108545_turn_4": {
+   "query": "Is there something in the rules that actually makes judges have to do that, even when everyone knows the rule?",
+   "rewrite": "What legal rules or principles require judges to cite precedent even when the legal principle is widely known and already established?",
+   "rewritten": true
+  },
+  "ex_108545_turn_5": {
+   "query": "What makes a judge pick one case over another when they all say basically the same thing?",
+   "rewrite": "What factors influence a judge's decision to cite one legal case over another when they all establish the same legal principle?",
+   "rewritten": true
+  },
+  "ex_108545_turn_6": {
+   "query": "I’m curious—do judges ever pick certain cases just to make their reasoning seem more neutral to both sides?",
+   "rewrite": "Do judges selectively cite certain cases to make their reasoning appear more neutral to both sides of a legal dispute?",
+   "rewritten": true
+  },
+  "ex_108545_turn_7": {
+   "query": "Does using that kind of standard wording make their arguments seem stronger or just kind of routine?",
+   "rewrite": "Does using standardized legal citation wording make judicial arguments appear stronger or merely routine?",
+   "rewritten": true
+  },
+  "ex_108545_turn_8": {
+   "query": "Is that kind of citation basically a way to shut down any other possible readings someone might suggest?",
+   "rewrite": "Does citing established precedent in judicial opinions essentially shut down alternative interpretations of the law?",
+   "rewritten": true
+  },
+  "ex_108508_turn_1": {
+   "query": "Regarding traffic stops, do you actually have to hand over your real driver’s license to the officer, or is showing it enough?",
+   "rewrite": "Regarding traffic stops, do you actually have to hand over your real driver’s license to the officer, or is showing it enough?",
+   "rewritten": false
+  },
+  "ex_108508_turn_2": {
+   "query": "Is it really the security features on the license that make them need the original instead of a copy?",
+   "rewrite": "Why do traffic officers need the original driver's license to verify its security features instead of a copy?",
+   "rewritten": true
+  },
+  "ex_108508_turn_3": {
+   "query": "Are there any states where you’re actually allowed to just show a copy or a digital license instead?",
+   "rewrite": "Are there any states that allow showing a digital or copied driver's license instead of the original during a traffic stop?",
+   "rewritten": true
+  },
+  "ex_108508_turn_4": {
+   "query": "Can an officer actually keep your license, or is it just supposed to be a quick check and hand back?",
+   "rewrite": "Can a police officer keep your physical driver’s license after a traffic stop, or is it only supposed to be a quick check and then returned?",
+   "rewritten": true
+  },
+  "ex_108508_turn_5": {
+   "query": "Is the cop’s authority to ask for your license actually based on the same rules as a judge’s, or is it totally separate?",
+   "rewrite": "Is a police officer's authority to request a driver's license based on the same legal principles as a judge's authority or is it a separate legal framework?",
+   "rewritten": true
+  },
+  "ex_108508_turn_6": {
+   "query": "What about the person who owns the car—do they have to show ID too if they’re not driving?",
+   "rewrite": "Do car owners have to show ID when they are not driving during a traffic stop?",
+   "rewritten": true
+  },
+  "ex_108376_turn_1": {
+   "query": "In contract disputes, how much does in-store advertising or special deals change what the written contract actually means?",
+   "rewrite": "In contract disputes, how much does in-store advertising or special deals change what the written contract actually means?",
+   "rewritten": false
+  },
+  "ex_108376_turn_2": {
+   "query": "Can stuff like ads or what the salesperson says actually change what the contract means in Australia?",
+   "rewrite": "Can in-store advertising or what a salesperson says change the meaning of a contract in Australia?",
+   "rewritten": true
+  },
+  "ex_108376_turn_3": {
+   "query": "Would an Aussie court ever look at what both sides actually thought the deal was, instead of just the contract wording?",
+   "rewrite": "Would an Australian court consider the actual understanding or intent of both parties regarding a contract, rather than just the written wording?",
+   "rewritten": true
+  },
+  "ex_108376_turn_4": {
+   "query": "What happens if the contract wording is actually unclear—do they just throw out that part, or pick a side?",
+   "rewrite": "What happens if contract wording is unclear in Australia—do courts discard the unclear part or interpret it by considering what the parties actually intended?",
+   "rewritten": true
+  },
+  "ex_108164_turn_1": {
+   "query": "In UK rental law, are tenants expected to figure out and fix small issues themselves before asking the landlord for help?",
+   "rewrite": "In UK rental law, are tenants expected to figure out and fix small issues themselves before asking the landlord for help?",
+   "rewritten": false
+  },
+  "ex_108164_turn_2": {
+   "query": "Would a tenant actually be expected to check things like batteries or filters before getting the landlord involved?",
+   "rewrite": "In UK rental law, are tenants expected to check and replace batteries or filters themselves before contacting the landlord?",
+   "rewritten": true
+  },
+  "ex_108164_turn_3": {
+   "query": "Are landlords actually supposed to tell tenants where stuff like the stopcock is, or do tenants just have to ask?",
+   "rewrite": "In UK rental law, are landlords required to tell tenants the location of essential fixtures like the stopcock?",
+   "rewritten": true
+  },
+  "ex_108164_turn_4": {
+   "query": "I wonder if landlords can actually ask tenants to pay those call-out charges when it turns out to be a simple fix?",
+   "rewrite": "Are UK landlords allowed to charge tenants call-out fees for simple repairs that should have been handled by the tenant?",
+   "rewritten": true
+  },
+  "ex_108164_turn_5": {
+   "query": "If it’s just normal wear and tear, would the tenant still have to cover those call-out fees?",
+   "rewrite": "Are tenants responsible for call-out fees when the issue is due to normal wear and tear in UK rental law?",
+   "rewritten": true
+  },
+  "ex_107549_turn_1": {
+   "query": "In County Court Part 8 claims, when does the court serve the claim form to the defendant, and when can the claimant do it instead?",
+   "rewrite": "In County Court Part 8 claims, when does the court serve the claim form to the defendant, and when can the claimant do it instead?",
+   "rewritten": false
+  },
+  "ex_107549_turn_2": {
+   "query": "What happens if the claimant doesn’t give the court enough copies to serve the defendant?",
+   "rewrite": "What happens if a claimant doesn't provide enough copies of the claim form for service in County Court Part 8?",
+   "rewritten": true
+  },
+  "ex_107549_turn_3": {
+   "query": "Are there other papers or documents besides the claim form that need to be copied for each defendant too?",
+   "rewrite": "Are there other documents besides the claim form that need to be copied for each defendant in County Court Part 8 claims?",
+   "rewritten": true
+  },
+  "ex_107549_turn_4": {
+   "query": "How would someone double-check if the court actually sent out the claim form or not?",
+   "rewrite": "How can a claimant verify that the court actually served the claim form to the defendant in a County Court Part 8 claim?",
+   "rewritten": true
+  },
+  "ex_107549_turn_5": {
+   "query": "What happens if someone waits almost the whole 4 months to serve it and there's confusion over who should do it?",
+   "rewrite": "What happens if a claimant waits nearly four months to serve the claim form in a County Court Part 8 claim and there is confusion over whether the court or the claimant should be responsible for serving it?",
+   "rewritten": true
+  },
+  "ex_107549_turn_6": {
+   "query": "If the claim form isn’t served properly, does that just end the case, or can they fix it somehow?",
+   "rewrite": "What happens if a claim form is not served properly in County Court Part 8 and can it be fixed before the 4-month deadline?",
+   "rewritten": true
+  },
+  "ex_107549_turn_7": {
+   "query": "Why would the court sometimes go ahead and serve it anyway, even if the claimant says they’ll do it?",
+   "rewrite": "Why would the court serve a claim form itself instead of waiting for the claimant to serve it, and what are the conditions under which the court intervenes in the service process?",
+   "rewritten": true
+  },
+  "ex_107522_turn_1": {
+   "query": "In international agreements, can a government end a deal if a sudden housing crisis and refugee influx drastically change the situation?",
+   "rewrite": "In international agreements, can a government end a deal if a sudden housing crisis and refugee influx drastically change the situation?",
+   "rewritten": false
+  },
+  "ex_107522_turn_2": {
+   "query": "What actually happens to the government if they break the deal—are they on the hook for damages, or does it just end there?",
+   "rewrite": "What happens to a government if it breaks an international agreement due to a sudden housing crisis and refugee influx, and are they liable for damages?",
+   "rewritten": true
+  },
+  "ex_107522_turn_3": {
+   "query": "Would a housing boom and big refugee waves really count as things nobody could have seen coming back then?",
+   "rewrite": "Could a housing boom and large refugee waves be considered unforeseeable events at the time they occurred?",
+   "rewritten": true
+  },
+  "ex_107522_turn_4": {
+   "query": "I wonder if pulling out of deals like that would make other investors think twice about coming in later?",
+   "rewrite": "Will a government's decision to exit international agreements due to unforeseen housing crises or refugee influxes make other investors hesitant to enter similar deals in the future?",
+   "rewritten": true
+  },
+  "ex_107334_turn_1": {
+   "query": "In open-source software, could someone be held legally responsible if they knowingly submit vulnerable code, even with a liability disclaimer?",
+   "rewrite": "In open-source software, could someone be held legally responsible if they knowingly submit vulnerable code, even with a liability disclaimer?",
+   "rewritten": false
+  },
+  "ex_107334_turn_2": {
+   "query": "What happens if the university didn't catch what the researchers were doing—could they actually get sued for that?",
+   "rewrite": "Could a university be held legally liable if it failed to detect and prevent researchers from knowingly submitting vulnerable code to open-source software projects?",
+   "rewritten": true
+  },
+  "ex_107334_turn_3": {
+   "query": "Is it enough that they didn’t mean for anything bad to happen, or would a court still say they should’ve seen the risk?",
+   "rewrite": "Can a court hold someone legally responsible for submitting vulnerable code to open-source software if they didn't intend to cause harm but failed to anticipate the risks?",
+   "rewritten": true
+  },
+  "ex_107211_turn_1": {
+   "query": "In trust law, what happens if all adult beneficiaries agree to end a trust before its original terms are met?",
+   "rewrite": "In trust law, what happens if all adult beneficiaries agree to end a trust before its original terms are met?",
+   "rewritten": false
+  },
+  "ex_107211_turn_2": {
+   "query": "Is there something trustees can do to make sure they’re not held responsible if someone changes their mind later?",
+   "rewrite": "What measures can trustees take to protect themselves from liability if beneficiaries later decide to terminate a trust early?",
+   "rewritten": true
+  },
+  "ex_107211_turn_3": {
+   "query": "What happens if some of the beneficiaries haven’t actually reached the age set out in the trust yet?",
+   "rewrite": "What happens if some beneficiaries haven't reached the age specified in the trust when the trust is being terminated or modified?",
+   "rewritten": true
+  },
+  "ex_107150_turn_1": {
+   "query": "Regarding the Ninth Amendment, how does it make sure that rights not listed in the Constitution are still protected?",
+   "rewrite": "Regarding the Ninth Amendment, how does it make sure that rights not listed in the Constitution are still protected?",
+   "rewritten": false
+  },
+  "ex_107150_turn_2": {
+   "query": "Is there a reason courts don’t just use the Ninth Amendment itself to protect those unlisted rights?",
+   "rewrite": "Why don't courts rely solely on the Ninth Amendment to protect unlisted rights?",
+   "rewritten": true
+  },
+  "ex_107150_turn_3": {
+   "query": "Is it mostly because they worry using the Ninth could open the door to way too many new rights?",
+   "rewrite": "Why do courts hesitate to use the Ninth Amendment to protect unlisted rights, and is it because they fear it could lead to an unlimited number of newly recognized rights?",
+   "rewritten": true
+  },
+  "ex_107150_turn_4": {
+   "query": "Have any of those legal scholars actually changed how judges look at the Ninth Amendment, or is it still mostly ignored?",
+   "rewrite": "Have any legal scholars changed how judges interpret the Ninth Amendment, or is it still primarily ignored in court decisions?",
+   "rewritten": true
+  },
+  "ex_107150_turn_5": {
+   "query": "Did Goldberg’s take on the Ninth actually change how people think about unlisted rights, or did it not really catch on?",
+   "rewrite": "Did Goldberg's interpretation of the Ninth Amendment actually influence judicial thinking about unlisted rights, or did it fail to gain widespread acceptance?",
+   "rewritten": true
+  },
+  "ex_106657_turn_1": {
+   "query": "In judicial ethics, is it okay for a lawyer to talk to a judge about a case before anyone has actually filed a lawsuit?",
+   "rewrite": "In judicial ethics, is it okay for a lawyer to talk to a judge about a case before anyone has actually filed a lawsuit?",
+   "rewritten": false
+  },
+  "ex_106657_turn_2": {
+   "query": "What kind of trouble could a lawyer get into if they do that before anything’s officially filed?",
+   "rewrite": "What legal consequences could a lawyer face for discussing a case with a judge before a lawsuit is officially filed?",
+   "rewritten": true
+  },
+  "ex_106657_turn_3": {
+   "query": "Is there a clear line for when something counts as 'impending,' or is it kind of up to the judge?",
+   "rewrite": "Is there a clear definition or standard for what constitutes an 'impending' matter in judicial ethics, or is it left to the discretion of the judge?",
+   "rewritten": true
+  },
+  "ex_106657_turn_4": {
+   "query": "Would that kind of talk mean the judge has to step aside if the case actually goes to court?",
+   "rewrite": "Does talking to a judge about a case before it's filed require the judge to recuse themselves if the case eventually goes to court?",
+   "rewritten": true
+  },
+  "ex_106356_turn_1": {
+   "query": "In court testimony, is it illegal to give an answer that's literally true but hides important facts?",
+   "rewrite": "In court testimony, is it illegal to give an answer that's literally true but hides important facts?",
+   "rewritten": false
+  },
+  "ex_106356_turn_2": {
+   "query": "What happens if the lawyers just miss asking the right questions—does that mess with how solid the testimony is?",
+   "rewrite": "What happens if lawyers fail to ask the right follow-up questions during court testimony and how does that affect the reliability and integrity of the testimony?",
+   "rewritten": true
+  },
+  "ex_106356_turn_3": {
+   "query": "Is there something lawyers can do in the middle of questioning if they think a witness is being too evasive?",
+   "rewrite": "What can lawyers do during court questioning if they suspect a witness is being evasive?",
+   "rewritten": true
+  },
+  "ex_106352_turn_1": {
+   "query": "In U.S. tax law, are PFICs held in 401(k) or HSA accounts actually exempt from Form 8621 reporting and PFIC taxes?",
+   "rewrite": "In U.S. tax law, are PFICs held in 401(k) or HSA accounts actually exempt from Form 8621 reporting and PFIC taxes?",
+   "rewritten": false
+  },
+  "ex_106352_turn_2": {
+   "query": "What about HSAs though—do those get the same PFIC reporting break as 401(k)s?",
+   "rewrite": "Do HSAs get the same PFIC reporting exemption as 401(k)s?",
+   "rewritten": true
+  },
+  "ex_106352_turn_3": {
+   "query": "Is there anywhere the IRS actually says HSAs count as tax-exempt for PFIC stuff?",
+   "rewrite": "Does the IRS explicitly state that HSAs are considered tax-exempt for PFIC reporting and taxation?",
+   "rewritten": true
+  },
+  "ex_106352_turn_4": {
+   "query": "Is a 401(k) actually counted as a 401(a) plan in the tax code for this PFIC exemption?",
+   "rewrite": "Does a 401(k) qualify as a 401(a) plan for PFIC exemption purposes under U.S. tax code?",
+   "rewritten": true
+  },
+  "ex_106352_turn_5": {
+   "query": "If a startup overseas mostly just holds cash, could it still count as a PFIC inside a 401(k) or HSA?",
+   "rewrite": "Is a startup that primarily holds cash considered a PFIC when held in a 401(k) or HSA account?",
+   "rewritten": true
+  },
+  "ex_106352_turn_6": {
+   "query": "Does it only count if the account’s totally tax-exempt, or do tax-advantaged ones like 401(k)s and HSAs qualify too?",
+   "rewrite": "Do tax-advantaged retirement accounts like 401(k)s and HSAs qualify for PFIC exemption even if they are not fully tax-exempt?",
+   "rewritten": true
+  },
+  "ex_106352_turn_7": {
+   "query": "Hmm, does the fact that HSAs aren’t tax-exempt under 501(a) mean PFICs in them don’t get that break?",
+   "rewrite": "Do HSAs qualify for the PFIC exemption despite not being fully tax-exempt under Section 501(a) of the IRS code?",
+   "rewritten": true
+  },
+  "ex_106297_turn_1": {
+   "query": "In school free speech cases, can handing out condoms count as protected expression, or is it just giving out an item?",
+   "rewrite": "In school free speech cases, can handing out condoms count as protected expression, or is it just giving out an item?",
+   "rewritten": false
+  },
+  "ex_106297_turn_2": {
+   "query": "How do they figure out if those rules are really fair, especially when it looks like they're only enforced for certain things?",
+   "rewrite": "How do schools determine if free speech rules are fair when they're applied inconsistently to different types of expression, such as distributing condoms versus other items?",
+   "rewritten": true
+  },
+  "ex_106297_turn_3": {
+   "query": "Would putting out condoms right next to info about birth control make it more obvious he was trying to send a message?",
+   "rewrite": "Is placing condoms next to birth control information considered a clear attempt to send a political or social message under free speech laws in schools?",
+   "rewritten": true
+  },
+  "ex_106202_turn_1": {
+   "query": "In international law, does France need Israel’s permission before arresting Israeli officials under an ICC warrant?",
+   "rewrite": "In international law, does France need Israel’s permission before arresting Israeli officials under an ICC warrant?",
+   "rewritten": false
+  },
+  "ex_106202_turn_2": {
+   "query": "Has any country actually gone ahead and arrested officials from a non-ICC member before, or do they usually hold back?",
+   "rewrite": "Have any countries arrested officials from a non-ICC member state without the country's consent, and what are the international legal precedents or practices regarding such arrests?",
+   "rewritten": true
+  },
+  "ex_106202_turn_3": {
+   "query": "Wait, doesn’t Article 27 mean those officials can’t actually claim immunity then?",
+   "rewrite": "Does Article 27 of the International Criminal Court Statute override the immunity of officials from non-ICC member states?",
+   "rewritten": true
+  },
+  "ex_106202_turn_4": {
+   "query": "But what if France has another treaty that says it needs the other country’s OK before making an arrest—what happens then?",
+   "rewrite": "What happens if a country like France has a bilateral treaty requiring the other country's consent before arresting its officials, despite international immunity rules?",
+   "rewritten": true
+  },
+  "ex_106202_turn_5": {
+   "query": "I’m curious—does that long-standing immunity for sitting leaders actually take priority over what France agreed to in the Rome Statute?",
+   "rewrite": "Does longstanding immunity for sitting leaders take priority over France's obligations under the Rome Statute?",
+   "rewritten": true
+  },
+  "ex_105998_turn_1": {
+   "query": "In UK money laundering laws, do you really have to report someone just for wearing something they stole, like a hat?",
+   "rewrite": "In UK money laundering laws, do you really have to report someone just for wearing something they stole, like a hat?",
+   "rewritten": false
+  },
+  "ex_105998_turn_2": {
+   "query": "Wait, do you actually have to know the hat was stolen for it to count as money laundering?",
+   "rewrite": "Do you need to know a hat was stolen for it to count as money laundering in the UK?",
+   "rewritten": true
+  },
+  "ex_105998_turn_3": {
+   "query": "What happens if someone in a bank knows a hat’s stolen but doesn’t report it—does that break the rules too?",
+   "rewrite": "What happens if a bank employee knows a stolen hat is in their possession but fails to report it under UK money laundering laws?",
+   "rewritten": true
+  },
+  "ex_105998_turn_4": {
+   "query": "I wonder how they decide if it’s just theft or if it counts as money laundering too?",
+   "rewrite": "How do authorities determine whether theft of an item, like a stolen hat, counts as money laundering under UK law?",
+   "rewritten": true
+  },
+  "ex_105998_turn_5": {
+   "query": "Is there something specific that makes them pick one charge over the other for stuff like a stolen hat?",
+   "rewrite": "What factors determine whether handling a stolen hat is classified as theft or money laundering under UK law?",
+   "rewritten": true
+  },
+  "ex_105991_turn_1": {
+   "query": "In congressional hearings, how does a court decide if you really can use the Fifth Amendment to avoid answering questions?",
+   "rewrite": "In congressional hearings, how does a court decide if you really can use the Fifth Amendment to avoid answering questions?",
+   "rewritten": false
+  },
+  "ex_105991_turn_2": {
+   "query": "Can you actually sue Congress for that, or does that law only work against state officials?",
+   "rewrite": "Can you sue Congress for violating the Fifth Amendment, or does the Fifth Amendment only protect against questions from state officials?",
+   "rewritten": true
+  },
+  "ex_105991_turn_3": {
+   "query": "What actually has to happen for Congress to make someone answer even if they plead the Fifth?",
+   "rewrite": "What conditions must be met for Congress to compel a witness to answer questions despite a Fifth Amendment plea?",
+   "rewritten": true
+  },
+  "ex_105991_turn_4": {
+   "query": "Is there a certain way you have to say it for Congress to accept you’re pleading the Fifth?",
+   "rewrite": "What is the specific way you must state the Fifth Amendment to invoke it during a congressional hearing?",
+   "rewritten": true
+  },
+  "ex_105991_turn_5": {
+   "query": "What happens if it’s the Capitol Police who actually force you to testify—can they get in trouble for that?",
+   "rewrite": "Can Capitol Police be held accountable or sued for forcing someone to testify against their Fifth Amendment rights?",
+   "rewritten": true
+  },
+  "ex_105991_turn_6": {
+   "query": "I’m curious—if someone’s rights get ignored during a hearing, does Congress have its own way to fix that before it goes to court?",
+   "rewrite": "Does Congress have an internal process or mechanism to address violations of constitutional rights during hearings before they reach federal court?",
+   "rewritten": true
+  },
+  "ex_105761_turn_1": {
+   "query": "In family property transfers, does the law assume the recipient actually owns the property, not just holds the title?",
+   "rewrite": "In family property transfers, does the law assume the recipient actually owns the property, not just holds the title?",
+   "rewritten": false
+  },
+  "ex_105761_turn_2": {
+   "query": "What happens if there’s no gift presumption—can someone still prove they kept a real interest in the property?",
+   "rewrite": "What happens if there is no gift presumption in family property transfers—can a recipient still prove they maintained a real interest in the property?",
+   "rewritten": true
+  },
+  "ex_105761_turn_3": {
+   "query": "Is there a certain level of proof someone needs to show that it really was a gift and not just a trust?",
+   "rewrite": "What level of evidence is required to prove a property transfer was actually a gift rather than a resulting trust?",
+   "rewritten": true
+  },
+  "ex_105761_turn_4": {
+   "query": "Which family relationships actually trigger that presumption, anyway? Is it just parents and kids, or does it go wider?",
+   "rewrite": "Which family relationships trigger the presumption of a gift in property transfers, and does it include relationships beyond parent and child?",
+   "rewritten": true
+  },
+  "ex_105761_turn_5": {
+   "query": "Can stuff people say or do after the transfer actually count as proof against that gift presumption?",
+   "rewrite": "Can statements or actions taken after a property transfer count as evidence against the presumption of a gift in family property transfers?",
+   "rewritten": true
+  },
+  "ex_105722_turn_1": {
+   "query": "In US federal law, why are some code titles called 'Positive Law' while others are 'Non-Positive Law'?",
+   "rewrite": "In US federal law, why are some code titles called 'Positive Law' while others are 'Non-Positive Law'?",
+   "rewritten": false
+  },
+  "ex_105722_turn_2": {
+   "query": "Does it get confusing when new laws take a while to show up in the Code?",
+   "rewrite": "Does it get confusing when new laws are enacted slowly and take a long time to be reflected in the U.S. Code?",
+   "rewritten": true
+  },
+  "ex_105722_turn_3": {
+   "query": "Is that whole mix because they had to piece together laws from all over the place for each topic?",
+   "rewrite": "Why were U.S. federal code titles pieced together from scattered laws across different sources for each legal topic?",
+   "rewritten": true
+  },
+  "ex_105722_turn_4": {
+   "query": "I’m curious—did that make people trust the Code less before those Positive Law titles got passed?",
+   "rewrite": "Did the initial organization of the U.S. Code, without individual enactment of titles, reduce trust in the Code before Positive Law titles were officially passed?",
+   "rewritten": true
+  },
+  "ex_105722_turn_5": {
+   "query": "How did things get so delayed before they finally pulled the Code together in 1934?",
+   "rewrite": "How was the compilation of the U.S. Code delayed before it was finally completed in 1934?",
+   "rewritten": true
+  },
+  "ex_105614_turn_1": {
+   "query": "In contract law, why do even top judges like Roberts and Posner often skip reading the fine print before signing?",
+   "rewrite": "In contract law, why do even top judges like Roberts and Posner often skip reading the fine print before signing?",
+   "rewritten": false
+  },
+  "ex_105614_turn_2": {
+   "query": "Do longer and more complicated contracts just make it even less likely that anyone, even judges, will bother reading them?",
+   "rewrite": "Do longer and more complicated contracts make it less likely that even judges will bother reading them?",
+   "rewritten": true
+  },
+  "ex_105614_turn_3": {
+   "query": "Is it just that they figure nothing bad is likely to happen if they skip the details?",
+   "rewrite": "Why do people, including judges, believe skipping contract details is rational if nothing bad is likely to happen?",
+   "rewritten": true
+  },
+  "ex_105614_turn_4": {
+   "query": "What happens if someone just refuses to sign because the fine print is too much?",
+   "rewrite": "What are the consequences of refusing to sign a contract because the fine print is too complex or lengthy?",
+   "rewritten": true
+  },
+  "ex_105563_turn_1": {
+   "query": "In death penalty cases, what can a prosecutor actually do if new evidence shows someone on death row might be innocent but they refuse help?",
+   "rewrite": "In death penalty cases, what can a prosecutor actually do if new evidence shows someone on death row might be innocent but they refuse help?",
+   "rewritten": false
+  },
+  "ex_105563_turn_2": {
+   "query": "Is there ever a situation where a court can just step in and pick someone to represent the inmate anyway?",
+   "rewrite": "Can a court appoint a lawyer to represent an inmate on death row when the prosecutor refuses to provide assistance or help?",
+   "rewritten": true
+  },
+  "ex_105563_turn_3": {
+   "query": "Can a governor actually stop an execution like that even if the inmate says no?",
+   "rewrite": "Can a governor stop an execution if new evidence shows the inmate might be innocent and the inmate refuses help?",
+   "rewritten": true
+  },
+  "ex_105563_turn_4": {
+   "query": "Has there ever been a case where a third party actually managed to stop an execution even though the inmate refused to help?",
+   "rewrite": "Has there ever been a case where a third party successfully stopped an execution despite the inmate refusing legal representation?",
+   "rewritten": true
+  },
+  "ex_105563_turn_5": {
+   "query": "How do courts handle it if new evidence comes out but nobody with standing steps up for the inmate?",
+   "rewrite": "How do courts handle new evidence of innocence on death row when no third party with standing steps up to represent the inmate?",
+   "rewritten": true
+  },
+  "ex_105509_turn_1": {
+   "query": "In British nationality law, who exactly was considered a Citizen of the United Kingdom and Colonies in 1979?",
+   "rewrite": "In British nationality law, who exactly was considered a Citizen of the United Kingdom and Colonies in 1979?",
+   "rewritten": false
+  },
+  "ex_105509_turn_2": {
+   "query": "Which law actually set up CUKC status in the first place, and did it treat people born in the UK any differently from those born in the colonies?",
+   "rewrite": "Which law established Citizen of the United Kingdom and Colonies (CUKC) status and how did it treat people born in the UK compared to those born in the colonies?",
+   "rewritten": true
+  },
+  "ex_105509_turn_3": {
+   "query": "I’m curious—did ‘British subject’ and ‘Commonwealth citizen’ actually mean different things back then, or were they basically the same?",
+   "rewrite": "Did 'British subject' and 'Commonwealth citizen' mean different things in British nationality law in 1979, or were they essentially the same?",
+   "rewritten": true
+  },
+  "ex_105509_turn_4": {
+   "query": "How was being a 'British subject without citizenship' actually different from being a CUKC back then?",
+   "rewrite": "What was the difference between being a British subject without citizenship and being a Citizen of the United Kingdom and Colonies under British nationality law in 1979?",
+   "rewritten": true
+  },
+  "ex_105509_turn_5": {
+   "query": "I wonder, did Canadians back then have the same rights in the UK as people who were CUKCs?",
+   "rewrite": "Did Canadians in 1979 have the same rights in the UK as people who were Citizens of the United Kingdom and Colonies?",
+   "rewritten": true
+  },
+  "ex_105509_turn_6": {
+   "query": "Is there any way someone back then could be a 'British subject with citizenship' but not a CUKC?",
+   "rewrite": "Was there a distinction between being a British subject with citizenship and being a Citizen of the United Kingdom and Colonies in the UK before 1979?",
+   "rewritten": true
+  },
+  "ex_105509_turn_7": {
+   "query": "If someone was born in the UK back then, did they automatically get CUKC status, or did their parents’ nationality matter?",
+   "rewrite": "Did people born in the UK in 1979 automatically receive CUKC status or was their parents' nationality a determining factor in determining CUKC status?",
+   "rewritten": true
+  },
+  "ex_105227_turn_1": {
+   "query": "In contract work, who usually pays if unexpected problems come up and extra work is needed that wasn't in the original agreement?",
+   "rewrite": "In contract work, who usually pays if unexpected problems come up and extra work is needed that wasn't in the original agreement?",
+   "rewritten": false
+  },
+  "ex_105227_turn_2": {
+   "query": "What actually counts as a 'latent condition' in these contracts anyway?",
+   "rewrite": "What constitutes a latent condition in construction contracts?",
+   "rewritten": true
+  },
+  "ex_105227_turn_3": {
+   "query": "What happens if the contractor just can’t finish because of something the owner was supposed to handle?",
+   "rewrite": "What happens if a contractor cannot complete contract work due to a condition the owner was responsible for handling and was reasonably foreseeable?",
+   "rewritten": true
+  },
+  "ex_105160_turn_1": {
+   "query": "In 1950s US law, what rules did judges have to follow when getting involved in will or property disputes like in 'The Man in the Gray Flannel Suit'?",
+   "rewrite": "In 1950s US law, what rules did judges have to follow when getting involved in will or property disputes like in 'The Man in the Gray Flannel Suit'?",
+   "rewritten": false
+  },
+  "ex_105160_turn_2": {
+   "query": "Is it actually okay for a judge back then to meet privately with people in a case like that?",
+   "rewrite": "Were private meetings between 1950s U.S. judges and parties involved in will or property disputes allowed or considered acceptable under the rules of fairness and impartiality?",
+   "rewritten": true
+  },
+  "ex_105160_turn_3": {
+   "query": "Would a judge in that situation have to step aside if the case went to court?",
+   "rewrite": "Did a judge in 1950s US law have to recuse themselves if they had private meetings with one party in a will or property dispute?",
+   "rewritten": true
+  },
+  "ex_93839_turn_1": {
+   "query": "In Congress, what actually happens when a bill is 'ordered to be reported' by a committee, and how is that different from it being put on a calendar for debate?",
+   "rewrite": "In Congress, what actually happens when a bill is 'ordered to be reported' by a committee, and how is that different from it being put on a calendar for debate?",
+   "rewritten": false
+  },
+  "ex_93839_turn_2": {
+   "query": "Is there an easy way to see when it's officially been sent to the Clerk after committee?",
+   "rewrite": "How can I easily find out when a bill is officially sent to the Clerk after being reported by a committee?",
+   "rewritten": true
+  },
+  "ex_93839_turn_3": {
+   "query": "Any idea how they decide which calendar a bill like HR 1320 ends up on?",
+   "rewrite": "How are bills like HR 1320 assigned to specific calendars in the House of Representatives?",
+   "rewritten": true
+  },
+  "ex_93839_turn_4": {
+   "query": "Is there something that can hold up a bill after the committee votes it out, before it shows up in the calendar?",
+   "rewrite": "What mechanisms or processes can delay a bill after committee approval before it appears on the House calendar?",
+   "rewritten": true
+  },
+  "ex_93839_turn_5": {
+   "query": "Any idea how people actually find out when the Rules Committee is about to act on a bill like that?",
+   "rewrite": "How do people find out when the Rules Committee is about to act on a bill like HR 1320?",
+   "rewritten": true
+  },
+  "ex_93729_turn_1": {
+   "query": "In politics, what makes a group of people feel like they belong to the same nation?",
+   "rewrite": "In politics, what makes a group of people feel like they belong to the same nation?",
+   "rewritten": false
+  },
+  "ex_93729_turn_2": {
+   "query": "Is that why people talk about nations being tied to culture or ethnicity, but states are more about borders and governments?",
+   "rewrite": "What is the difference between nations defined by culture and ethnicity and states defined by borders and governments?",
+   "rewritten": true
+  },
+  "ex_93729_turn_3": {
+   "query": "I’m curious—how did empires rule over groups that didn’t see themselves as the same nation?",
+   "rewrite": "How did empires rule over groups that lacked a shared national culture or identity?",
+   "rewritten": true
+  },
+  "ex_93729_turn_4": {
+   "query": "When did countries start trying to match up their borders with their national identity, anyway?",
+   "rewrite": "When did countries begin aligning their borders with national identity?",
+   "rewritten": true
+  },
+  "ex_93729_turn_5": {
+   "query": "Can you give an example of a nation that doesn’t have its own state?",
+   "rewrite": "example of a nation without its own state",
+   "rewritten": true
+  },
+  "ex_93729_turn_6": {
+   "query": "How does the idea of sovereignty fit in when the nation and the state don’t really line up?",
+   "rewrite": "How does sovereignty function when a nation's cultural and ethnic identity does not align with the political boundaries of a state?",
+   "rewritten": true
+  },
+  "ex_93729_turn_7": {
+   "query": "Is that why leaders like Louis XIV focused more on controlling the state than representing the whole nation?",
+   "rewrite": "How did historical leaders like Louis XIV prioritize state control over national identity when nations and states didn't align?",
+   "rewritten": true
+  },
+  "ex_93394_turn_1": {
+   "query": "Regarding the recent Putin-Trump meeting, what official statements have been made about Russia’s main demands to end the conflict and who made them?",
+   "rewrite": "Regarding the recent Putin-Trump meeting, what official statements have been made about Russia’s main demands to end the conflict and who made them?",
+   "rewritten": false
+  },
+  "ex_93394_turn_2": {
+   "query": "Has anyone from the administration actually said how well those extra sanctions are supposed to work, or who put that out?",
+   "rewrite": "Who from the administration has stated the effectiveness of the additional sanctions and who issued that statement?",
+   "rewritten": true
+  },
+  "ex_93394_turn_3": {
+   "query": "Is there anything out there showing how Russia’s using its military or economic weight to stall talks right now?",
+   "rewrite": "How is Russia using its military and economic power to delay peace negotiations currently?",
+   "rewritten": true
+  },
+  "ex_93394_turn_4": {
+   "query": "Is there anything out there where the U.S. actually spells out limits on Ukraine’s attacks, and who’s that coming from?",
+   "rewrite": "Has the U.S. officially stated any limits on Ukraine’s attacks and, if so, who issued those limits?",
+   "rewritten": true
+  },
+  "ex_93394_turn_5": {
+   "query": "Has anyone from Russia actually come out and said they’d back security guarantees for Ukraine since that meeting?",
+   "rewrite": "Has any Russian official stated they would support security guarantees for Ukraine since the Putin-Trump meeting?",
+   "rewritten": true
+  },
+  "ex_93305_turn_1": {
+   "query": "In the case of Palestine Action, have any members actually been found guilty of violence against people, not just property damage?",
+   "rewrite": "In the case of Palestine Action, have any members actually been found guilty of violence against people, not just property damage?",
+   "rewritten": false
+  },
+  "ex_93305_turn_2": {
+   "query": "Do you know what actually happened with those three at the Elbit protest—like, what were they accused of doing exactly?",
+   "rewrite": "What were the specific accusations against the three individuals at the Elbit protest related to violence against people?",
+   "rewritten": true
+  },
+  "ex_93305_turn_3": {
+   "query": "Do you know when those incidents actually happened and what ended up happening with the charges?",
+   "rewrite": "When did the Elbit protest incidents in Bristol occur and what was the final outcome of the charges against Rosa Garland, Aleksandra Hobson, and Sana Kamal?",
+   "rewritten": true
+  },
+  "ex_93305_turn_4": {
+   "query": "Has there ever been a case where someone just felt threatened during one of their protests, even if they weren’t actually hurt?",
+   "rewrite": "Has there ever been a case where someone felt threatened during a protest in Palestine Action, even if they were not physically hurt?",
+   "rewritten": true
+  },
+  "ex_93305_turn_5": {
+   "query": "Would what they’ve actually done so far even count as terrorism under UK law, since most of it’s property damage?",
+   "rewrite": "Is Palestine Action's activity, primarily involving property damage and occasional assault, considered terrorism under UK law?",
+   "rewritten": true
+  },
+  "ex_93305_turn_6": {
+   "query": "Is that why you don’t see much detail about injuries in the news—because of those ongoing court cases?",
+   "rewrite": "Why is there little detail about injuries reported in the news during Palestine Action protests, given the ongoing court cases and allegations of violence against people?",
+   "rewritten": true
+  },
+  "ex_93264_turn_1": {
+   "query": "Regarding Palestinian prisoners in Israel, have any Western leaders publicly condemned Israel for arbitrarily detaining them, like some UN representatives have?",
+   "rewrite": "Regarding Palestinian prisoners in Israel, have any Western leaders publicly condemned Israel for arbitrarily detaining them, like some UN representatives have?",
+   "rewritten": false
+  },
+  "ex_93264_turn_2": {
+   "query": "Do they ever actually call Israel’s detentions illegal, or is it always just careful wording?",
+   "rewrite": "Do Western leaders ever explicitly call Israel's detention of Palestinian prisoners illegal or do they only use careful wording?",
+   "rewritten": true
+  },
+  "ex_93264_turn_3": {
+   "query": "Is the EU just a lot more direct when it talks about Hamas compared to how it addresses Israel?",
+   "rewrite": "How does the EU's criticism of Hamas compare to its criticism of Israel's detention practices?",
+   "rewritten": true
+  },
+  "ex_93254_turn_1": {
+   "query": "Regarding Gaza's legal status, how has Israel's Supreme Court explained why it doesn't see Gaza as occupied after 2005?",
+   "rewrite": "Regarding Gaza's legal status, how has Israel's Supreme Court explained why it doesn't see Gaza as occupied after 2005?",
+   "rewritten": false
+  },
+  "ex_93254_turn_2": {
+   "query": "Is calling Gaza a 'hostile territory' what shapes how Israel says it has to act toward it?",
+   "rewrite": "How does labeling Gaza as a 'hostile territory' influence Israel's legal and military actions toward it?",
+   "rewritten": true
+  },
+  "ex_93254_turn_3": {
+   "query": "Is that basically how Israel argues it doesn’t have to provide things like food or medical aid to Gaza?",
+   "rewrite": "How does Israel's argument that Gaza is a hostile territory explain its lack of obligation to provide food and medical aid?",
+   "rewritten": true
+  },
+  "ex_93254_turn_4": {
+   "query": "Did Israel point to pulling out its settlers and troops in 2005 as proof it wasn’t in control anymore?",
+   "rewrite": "Did Israel point to the withdrawal of its settlers and troops in 2005 as evidence of losing control over Gaza?",
+   "rewritten": true
+  },
+  "ex_93254_turn_5": {
+   "query": "Then who does Israel say actually runs Gaza, if they don’t accept either group as in charge?",
+   "rewrite": "Who does Israel say actually runs Gaza if it doesn't consider either the Palestinian Authority or Hamas to be in legitimate control?",
+   "rewritten": true
+  },
+  "ex_93254_turn_6": {
+   "query": "I wonder if not annexing Gaza is what makes Israel treat it so differently from places it’s actually claimed?",
+   "rewrite": "How does Israel's decision not to annex Gaza differ from its treatment of other territories it has claimed?",
+   "rewritten": true
+  },
+  "ex_93206_turn_1": {
+   "query": "In Thai politics, how can a group of senators start the process to remove the prime minister for ethical reasons?",
+   "rewrite": "In Thai politics, how can a group of senators start the process to remove the prime minister for ethical reasons?",
+   "rewritten": false
+  },
+  "ex_93206_turn_2": {
+   "query": "Is it really up to the Constitutional Court to just pause a prime minister’s duties like that while things are still being decided?",
+   "rewrite": "Can the Constitutional Court in Thailand temporarily suspend a prime minister's duties based on ethical violations while an investigation is ongoing?",
+   "rewritten": true
+  },
+  "ex_93206_turn_3": {
+   "query": "If the court decides she was never supposed to be prime minister after that date, what happens to everything she did during the suspension?",
+   "rewrite": "What happens to a prime minister's actions and decisions during a suspension by the Constitutional Court in Thailand if the court later determines they were never legally entitled to be prime minister?",
+   "rewritten": true
+  },
+  "ex_93206_turn_4": {
+   "query": "What actually counts as a serious ethical violation for a Thai prime minister, anyway?",
+   "rewrite": "What constitutes a serious ethical violation for a Thai prime minister?",
+   "rewritten": true
+  },
+  "ex_93206_turn_5": {
+   "query": "Is it any easier or harder for the court to kick out just one minister instead of the prime minister?",
+   "rewrite": "How does the Thai Constitutional Court's process for removing a single minister differ from removing the prime minister in terms of difficulty or ease?",
+   "rewritten": true
+  },
+  "ex_93132_turn_1": {
+   "query": "In Senate rules, how does the two-thirds requirement for changing filibuster rules make a weighted voting system harder to adopt?",
+   "rewrite": "In Senate rules, how does the two-thirds requirement for changing filibuster rules make a weighted voting system harder to adopt?",
+   "rewritten": false
+  },
+  "ex_93132_turn_2": {
+   "query": "Is it easier for the Senate to change filibuster rules since they're not set in the Constitution?",
+   "rewrite": "Is it easier for the Senate to change filibuster rules because they are not set in the Constitution?",
+   "rewritten": true
+  },
+  "ex_93132_turn_3": {
+   "query": "Wouldn’t a plan like that run into pushback for messing with the idea that every state’s supposed to have an equal say?",
+   "rewrite": "How would a weighted voting system in the Senate face pushback over violating the principle that every state has an equal say?",
+   "rewritten": true
+  },
+  "ex_93132_turn_4": {
+   "query": "I’m curious—would using the nuclear option like they did for nominations make it any easier to push through something like weighted voting?",
+   "rewrite": "Would using the nuclear option for filibuster rules make it easier to adopt a weighted voting system in the Senate?",
+   "rewritten": true
+  },
+  "ex_93132_turn_5": {
+   "query": "Do you think making that kind of change would just open the door to even more tweaks to Senate rules down the line?",
+   "rewrite": "Would adopting a weighted voting system in the Senate open the door to further changes in Senate rules?",
+   "rewritten": true
+  },
+  "ex_93132_turn_6": {
+   "query": "What happens if those constitutional supermajority rules clash with a weighted system for just the filibuster?",
+   "rewrite": "What happens if constitutional supermajority rules clash with a weighted voting system for the Senate filibuster?",
+   "rewritten": true
+  },
+  "ex_93132_turn_7": {
+   "query": "Would switching to weighted votes make it harder for the Senate to keep filibuster rules consistent from one session to the next?",
+   "rewrite": "Would adopting a weighted voting system for the Senate filibuster make it harder to maintain consistent filibuster rules across different sessions?",
+   "rewritten": true
+  },
+  "ex_91695_turn_1": {
+   "query": "In presidential voting rights, how does the law decide where a sitting President is supposed to register and vote?",
+   "rewrite": "In presidential voting rights, how does the law decide where a sitting President is supposed to register and vote?",
+   "rewritten": false
+  },
+  "ex_91695_turn_2": {
+   "query": "Is it the same deal for Senators and Representatives who live in D.C. while in office, or do they handle it differently?",
+   "rewrite": "How do voting rights differ for Senators and Representatives who live in D.C. while in office compared to presidential voting rules?",
+   "rewritten": true
+  },
+  "ex_91695_turn_3": {
+   "query": "What actually happens if a President switches their registration to D.C.—do they just lose out on having Senators?",
+   "rewrite": "What happens if a President registers to vote in D.C. instead of their home state, and does this affect their ability to have Senators represent them?",
+   "rewritten": true
+  },
+  "ex_91562_turn_1": {
+   "query": "In parliamentary governments, what’s the real difference between how smaller parties get cabinet roles in a coalition versus a minority government?",
+   "rewrite": "In parliamentary governments, what’s the real difference between how smaller parties get cabinet roles in a coalition versus a minority government?",
+   "rewritten": false
+  },
+  "ex_91562_turn_2": {
+   "query": "What actually happens day-to-day if the government doesn’t have any official deals with the other parties?",
+   "rewrite": "What happens day-to-day in a parliamentary government without formal agreements or coalitions with other parties?",
+   "rewritten": true
+  },
+  "ex_91562_turn_3": {
+   "query": "Who actually decides which party gets to try forming the government if no one has a majority?",
+   "rewrite": "Who decides which party forms the government when no party has a majority?",
+   "rewritten": true
+  },
+  "ex_91562_turn_4": {
+   "query": "Is that why opposition parties sometimes hesitate to bring down a minority government, since voters might blame them for another election?",
+   "rewrite": "Why do opposition parties hesitate to bring down a minority government, and what role do voters' potential blame and election risks play in their decision?",
+   "rewritten": true
+  },
+  "ex_91562_turn_5": {
+   "query": "What exactly is a confidence and supply deal, and how is that different from an actual coalition?",
+   "rewrite": "What is a confidence and supply deal and how does it differ from a formal coalition government?",
+   "rewritten": true
+  },
+  "ex_91562_turn_6": {
+   "query": "I’m curious—do parties in those deals have to stick together on every law, or just the really big ones?",
+   "rewrite": "Do parties in a confidence and supply deal have to stick together on every law or only on major ones like budgets and confidence motions?",
+   "rewritten": true
+  },
+  "ex_91562_turn_7": {
+   "query": "Does having to worry about losing a confidence vote make minority governments act differently day to day than coalitions do?",
+   "rewrite": "How do minority governments relying on confidence and supply deals differ in their day-to-day operations compared to coalition governments?",
+   "rewritten": true
+  },
+  "ex_91562_turn_8": {
+   "query": "What kinds of things can smaller parties actually get out of the government if they’re not in the cabinet?",
+   "rewrite": "What tangible benefits or advantages can smaller parties gain from being part of a confidence and supply deal without holding cabinet positions?",
+   "rewritten": true
+  },
+  "ex_91562_turn_9": {
+   "query": "Any idea why minority governments in Canada usually don’t last as long as majority or coalition ones?",
+   "rewrite": "Why do minority governments in Canada typically last shorter than majority or coalition governments?",
+   "rewritten": true
+  },
+  "ex_91562_turn_10": {
+   "query": "How open are those behind-the-scenes deals to the public, compared to official coalitions?",
+   "rewrite": "How transparent are behind-the-scenes confidence and supply deals compared to official coalition governments?",
+   "rewritten": true
+  },
+  "ex_91562_turn_11": {
+   "query": "Is that partly because of how Canada’s voting system works, compared to countries that use proportional representation?",
+   "rewrite": "How does Canada's first-past-the-post voting system affect the stability of minority governments compared to countries with proportional representation?",
+   "rewritten": true
+  },
+  "ex_91493_turn_1": {
+   "query": "In the ADL's 2024 audit, how did they decide what counts as antisemitism, especially when it comes to protests against Israel?",
+   "rewrite": "In the ADL's 2024 audit, how did they decide what counts as antisemitism, especially when it comes to protests against Israel?",
+   "rewritten": false
+  },
+  "ex_91493_turn_2": {
+   "query": "Would showing certain symbols at a protest automatically count as antisemitism, or is it more about the context?",
+   "rewrite": "Does displaying certain symbols at a protest automatically constitute antisemitism, or does context matter in determining whether it is considered antisemitic?",
+   "rewritten": true
+  },
+  "ex_91493_turn_3": {
+   "query": "Did they actually call out stuff like telling Jews to 'go back to Europe' as antisemitic, or did they separate that from just regular protest chants?",
+   "rewrite": "Did the ADL classify chants like \"tell Jews to go back to Europe\" as antisemitic or did they treat them separately from regular protest rhetoric?",
+   "rewritten": true
+  },
+  "ex_91493_turn_4": {
+   "query": "Did they actually break down how many protests ended up being labeled antisemitic, or talk about how tricky that is?",
+   "rewrite": "How did the ADL break down the number of protests labeled as antisemitic in their 2024 audit and what challenges did they face in determining which protests qualified?",
+   "rewritten": true
+  },
+  "ex_91493_turn_5": {
+   "query": "Did the audit talk about how that kind of rhetoric actually made Jewish students feel less safe or welcome?",
+   "rewrite": "Did the ADL's 2024 audit discuss how antisemitic rhetoric at anti-Israel protests affected Jewish students' sense of safety and welcome?",
+   "rewritten": true
+  },
+  "ex_91493_turn_6": {
+   "query": "Do they actually look at whether protestors even know about Hamas’s antisemitic history when they count these incidents?",
+   "rewrite": "Does the ADL consider whether protestors know about Hamas's antisemitic history when determining if protest rhetoric counts as antisemitism?",
+   "rewritten": true
+  },
+  "ex_91488_turn_1": {
+   "query": "In the recent pro-Gaza university protests, what kinds of illegal actions, if any, were actually reported—especially involving the police?",
+   "rewrite": "In the recent pro-Gaza university protests, what kinds of illegal actions, if any, were actually reported—especially involving the police?",
+   "rewritten": false
+  },
+  "ex_91488_turn_2": {
+   "query": "Did pro-Israel counterprotesters ever get violent at those protests, or was it mostly just the main groups clashing?",
+   "rewrite": "Were pro-Israel counterprotesters involved in violent actions during the pro-Gaza university protests, or were the clashes primarily between the main protest groups?",
+   "rewritten": true
+  },
+  "ex_91488_turn_3": {
+   "query": "Any idea how rare totally peaceful protests were this time, compared to other big US protests?",
+   "rewrite": "How rare were totally peaceful protests compared to other major US protests during the recent pro-Gaza university demonstrations?",
+   "rewritten": true
+  },
+  "ex_91488_turn_4": {
+   "query": "Is there any protest in recent history that had numbers even close to what happened this time?",
+   "rewrite": "Protests with similar levels of peacefulness and minimal violence to recent university pro-Gaza protests in the United States",
+   "rewritten": true
+  },
+  "ex_91488_turn_5": {
+   "query": "How did the cops actually handle things this time compared to, say, big protests in the '90s or 2000s?",
+   "rewrite": "How did police handling of pro-Gaza university protests in 2024 compare to their response during major protests in the 1990s or 2000s?",
+   "rewritten": true
+  },
+  "ex_91488_turn_6": {
+   "query": "Did stuff like sit-ins and building takeovers happen more or less often this time than during protests in the '60s or '70s?",
+   "rewrite": "How common were sit-ins and building takeovers during the 2024 pro-Gaza university protests compared to similar actions in the 1960s and 1970s?",
+   "rewritten": true
+  },
+  "ex_91488_turn_7": {
+   "query": "What kind of stuff actually happened at January 6th and Charlottesville that makes them stand out compared to these campus protests?",
+   "rewrite": "What made the January 6th Capitol riot and the 2017 Charlottesville rally stand out compared to recent campus protests in terms of violence, protest tactics, and police responses?",
+   "rewritten": true
+  },
+  "ex_91309_turn_1": {
+   "query": "In international trade, why does Trump think it's unfair that companies like BMW get VAT rebates when exporting cars from Europe?",
+   "rewrite": "In international trade, why does Trump think it's unfair that companies like BMW get VAT rebates when exporting cars from Europe?",
+   "rewritten": false
+  },
+  "ex_91309_turn_2": {
+   "query": "Is there a reason most economists don’t see VAT as giving Europe an edge over the US, then?",
+   "rewrite": "Why do most economists not view VAT as giving Europe a trade advantage over the United States?",
+   "rewritten": true
+  },
+  "ex_91309_turn_3": {
+   "query": "I’m curious—do those kinds of misunderstandings actually end up shaping what the US does about trade?",
+   "rewrite": "Do misunderstandings about VAT rebates and international trade influence US trade policies and decisions?",
+   "rewritten": true
+  },
+  "ex_91309_turn_4": {
+   "query": "Wait, if exports don’t get taxed, why isn’t that seen as giving them a boost?",
+   "rewrite": "Why doesn't not taxing exports being seen as a competitive advantage in international trade?",
+   "rewritten": true
+  },
+  "ex_91249_turn_1": {
+   "query": "In Ukrainian elections, can opposition leaders with criminal charges or convictions still run for president?",
+   "rewrite": "In Ukrainian elections, can opposition leaders with criminal charges or convictions still run for president?",
+   "rewritten": false
+  },
+  "ex_91249_turn_2": {
+   "query": "Would Yanukovych even be allowed to run since he’s been living in Russia all this time?",
+   "rewrite": "Can Viktor Yanukovych run for president of Ukraine given his criminal convictions and current residence in Russia?",
+   "rewritten": true
+  },
+  "ex_91249_turn_3": {
+   "query": "Hey, does being an ambassador count as living in Ukraine for that rule?",
+   "rewrite": "Does serving as a diplomat or ambassador count as living in Ukraine for the ten-year residency requirement to run for president?",
+   "rewritten": true
+  },
+  "ex_91249_turn_4": {
+   "query": "Is someone who's already been president twice in a row allowed to run again in Ukraine?",
+   "rewrite": "Can someone who has already been president of Ukraine twice in a row run for president again?",
+   "rewritten": true
+  },
+  "ex_91249_turn_5": {
+   "query": "What happens if a president gets kicked out early—can they actually run again in that special election?",
+   "rewrite": "Can a former Ukrainian president who was removed from office early run for president in a special election?",
+   "rewritten": true
+  },
+  "ex_91249_turn_6": {
+   "query": "Oh, do they actually have to prove they speak Ukrainian to get on the ballot?",
+   "rewrite": "Do Ukrainian presidential candidates need to prove they speak Ukrainian to be eligible for the ballot?",
+   "rewritten": true
+  },
+  "ex_91249_turn_7": {
+   "query": "Do they have to be 35 by election day, or is it just by the time they sign up?",
+   "rewrite": "What is the age requirement for running for president in Ukraine—do candidates need to be 35 by election day or by the time they sign up?",
+   "rewritten": true
+  },
+  "ex_91249_turn_8": {
+   "query": "What happens if someone’s just accused but hasn’t actually been found guilty yet—can they still run?",
+   "rewrite": "Can a candidate who has been accused of a crime but not yet found guilty run for president in Ukraine?",
+   "rewritten": true
+  },
+  "ex_91207_turn_1": {
+   "query": "In French politics, how has the rule about losing civil rights for political crimes changed who can run for office, and would it have affected earlier cases like Chirac’s?",
+   "rewrite": "In French politics, how has the rule about losing civil rights for political crimes changed who can run for office, and would it have affected earlier cases like Chirac’s?",
+   "rewritten": false
+  },
+  "ex_91207_turn_2": {
+   "query": "Do you know what specific risk the court pointed to that made them bar her right away?",
+   "rewrite": "What specific legal risk or factor did the court identify that led to the immediate barring of her right to run for office in French political law?",
+   "rewritten": true
+  },
+  "ex_91207_turn_3": {
+   "query": "What happened with Juppé and Fillon—were their bans as long as Le Pen’s, or was it different?",
+   "rewrite": "How do the civil rights bans for Juppé and Fillon compare to Le Pen's in French politics, and what were the key differences in duration or legal basis?",
+   "rewritten": true
+  },
+  "ex_91207_turn_4": {
+   "query": "Has anyone in France actually pushed for lifetime bans for corrupt politicians, or is that just talked about sometimes?",
+   "rewrite": "Has there been a proposal or push in France for lifetime bans on corrupt politicians, or is such a measure only discussed theoretically?",
+   "rewritten": true
+  },
+  "ex_91207_turn_5": {
+   "query": "I wonder if people ever feel like politicians get off easier than regular folks in these cases?",
+   "rewrite": "Do politicians in France face harsher penalties than regular citizens when convicted of corruption or fraud, and do they receive leniency in civil rights disqualifications compared to ordinary people?",
+   "rewritten": true
+  },
+  "ex_91207_turn_6": {
+   "query": "Has something like this ever really shaken up a major party before, or is this a first?",
+   "rewrite": "Has a lifetime ban or immediate disqualification of a major French politician for corruption or fraud ever significantly shaken up a major political party, or is the recent case of Le Pen's immediate ban considered a first in recent history?",
+   "rewritten": true
+  },
+  "ex_91207_turn_7": {
+   "query": "What actually makes a court decide someone’s crime is serious enough to get banned right away like that?",
+   "rewrite": "What factors do French courts consider to decide if a political crime is serious enough to warrant an immediate ban for a politician?",
+   "rewritten": true
+  },
+  "ex_91207_turn_8": {
+   "query": "Does it matter to the court if the money went to a party instead of someone’s own pocket?",
+   "rewrite": "Does it matter to the French court whether corrupt funds went to a political party instead of an individual's personal pocket when determining if a lifetime ban from office is warranted?",
+   "rewritten": true
+  },
+  "ex_91144_turn_1": {
+   "query": "In anti-Trump protests, do you think the lack of a single big event has made it harder to get large crowds involved?",
+   "rewrite": "In anti-Trump protests, do you think the lack of a single big event has made it harder to get large crowds involved?",
+   "rewritten": false
+  },
+  "ex_91144_turn_2": {
+   "query": "I wonder if it's just really hard to predict what actually gets people to show up in big numbers?",
+   "rewrite": "What factors make it difficult to predict what events or issues actually trigger large-scale public protests?",
+   "rewritten": true
+  },
+  "ex_91144_turn_3": {
+   "query": "Do you think the protests just haven’t had enough time to really pick up steam yet?",
+   "rewrite": "Have anti-Trump protests in 2025 had enough time to pick up steam yet?",
+   "rewritten": true
+  },
+  "ex_91112_turn_1": {
+   "query": "In Trump’s security clearance purge, can former officials still give useful national security advice without access to classified info?",
+   "rewrite": "In Trump’s security clearance purge, can former officials still give useful national security advice without access to classified info?",
+   "rewritten": false
+  },
+  "ex_91112_turn_2": {
+   "query": "Does pulling clearances like this actually change how national security stuff gets handled, or is it mostly just for show?",
+   "rewrite": "Does purging security clearances actually impact how national security decisions are made or is it primarily symbolic?",
+   "rewritten": true
+  },
+  "ex_91112_turn_3": {
+   "query": "I’m curious—if this keeps happening, could it mess with how future presidents handle security clearances?",
+   "rewrite": "Could frequent purges of security clearances from former officials disrupt how future presidents manage and access national security advice?",
+   "rewritten": true
+  },
+  "ex_90946_turn_1": {
+   "query": "In comparing government workforce sizes, how do groups like the OECD decide who counts as a government employee and why does that matter?",
+   "rewrite": "In comparing government workforce sizes, how do groups like the OECD decide who counts as a government employee and why does that matter?",
+   "rewritten": false
+  },
+  "ex_90946_turn_2": {
+   "query": "Do you know where the US actually lands on that scale compared to places like Norway?",
+   "rewrite": "How does the U.S. government workforce compare to Norway's in terms of OECD-defined public sector employment?",
+   "rewritten": true
+  },
+  "ex_90946_turn_3": {
+   "query": "Has the percentage of government workers in the US shifted much since 2019, or has it stayed pretty steady?",
+   "rewrite": "Has the percentage of government workers in the U.S. changed significantly since 2019?",
+   "rewritten": true
+  },
+  "ex_90709_turn_1": {
+   "query": "In voting systems, why can the double majority rule let some groups win even if their combined weight is less than others who lose?",
+   "rewrite": "In voting systems, why can the double majority rule let some groups win even if their combined weight is less than others who lose?",
+   "rewritten": false
+  },
+  "ex_90709_turn_2": {
+   "query": "Is that because you need more than just a certain total of votes—like, you also have to avoid a blocking group?",
+   "rewrite": "Why does the double majority rule require both country and population thresholds, and how does this prevent a blocking group from stopping a proposal even when the combined population support is below a certain threshold?",
+   "rewritten": true
+  },
+  "ex_90709_turn_3": {
+   "query": "Why can't you just add up the votes from both chambers like you do with weighted systems?",
+   "rewrite": "Why can't you simply add up votes from both chambers in a double majority voting system like weighted voting systems?",
+   "rewritten": true
+  },
+  "ex_90545_turn_1": {
+   "query": "In Syria's post-Assad transition, has the US made any moves to change its sanctions or released any official statements about lifting them?",
+   "rewrite": "In Syria's post-Assad transition, has the US made any moves to change its sanctions or released any official statements about lifting them?",
+   "rewritten": false
+  },
+  "ex_90545_turn_2": {
+   "query": "I’m curious—what’s the EU actually doing to ease up on Syria’s energy sanctions without dropping all the restrictions?",
+   "rewrite": "What is the EU doing to ease Syria's energy sanctions without lifting all restrictions?",
+   "rewritten": true
+  },
+  "ex_90545_turn_3": {
+   "query": "Does having just a six-month window for aid make it tough for groups to plan longer-term projects there?",
+   "rewrite": "Does a six-month waiver for humanitarian aid in Syria make it difficult for organizations to plan long-term development projects?",
+   "rewritten": true
+  },
+  "ex_90545_turn_4": {
+   "query": "Which banks or transport companies are actually seeing these changes, and what’s the EU hoping will happen because of it?",
+   "rewrite": "Which banks and transport companies in Syria are benefiting from the EU's eased sanctions, and what is the EU hoping to achieve through these changes?",
+   "rewritten": true
+  },
+  "ex_90221_turn_1": {
+   "query": "In government budgeting, how often do lawmakers delay promised wage or pension increases when the money just isn’t there?",
+   "rewrite": "In government budgeting, how often do lawmakers delay promised wage or pension increases when the money just isn’t there?",
+   "rewritten": false
+  },
+  "ex_90221_turn_2": {
+   "query": "Can governments just hold off on paying things like pensions even if there isn’t a new law saying they can?",
+   "rewrite": "Can governments delay pension payments without new legislation allowing it?",
+   "rewritten": true
+  },
+  "ex_90221_turn_3": {
+   "query": "I wonder if people start trusting politicians less when these fast-track delays keep happening?",
+   "rewrite": "Do frequent government delays in pension and wage payments erode public trust in politicians?",
+   "rewritten": true
+  },
+  "ex_90118_turn_1": {
+   "query": "In the latest budget talks, what did the Trump-backed plan change about helping states cover money lost to food stamp theft, and how much does that affect the budget right now?",
+   "rewrite": "In the latest budget talks, what did the Trump-backed plan change about helping states cover money lost to food stamp theft, and how much does that affect the budget right now?",
+   "rewritten": false
+  },
+  "ex_90118_turn_2": {
+   "query": "Did they end up dropping any of those pharmacy benefit manager changes in Trump’s second version, and does that shift the budget much?",
+   "rewrite": "Did Trump's second version of the budget drop any pharmacy benefit manager changes and does that shift the budget significantly?",
+   "rewritten": true
+  },
+  "ex_90118_turn_3": {
+   "query": "Any idea how much money cutting that congressional pay raise actually saved in the Trump version?",
+   "rewrite": "How much money did cutting the congressional pay raise save in the Trump budget version?",
+   "rewritten": true
+  },
+  "ex_90118_turn_4": {
+   "query": "What happens to funding for childhood cancer research now that they left out that Gabriella Miller program in Trump’s version?",
+   "rewrite": "What happens to funding for childhood cancer research now that the Gabriella Miller program was removed from Trump’s budget version?",
+   "rewritten": true
+  },
+  "ex_90118_turn_5": {
+   "query": "Any idea if dropping those junk fee rules actually changed the budget numbers at all, or just left people less protected?",
+   "rewrite": "Did dropping the junk fee rules in Trump’s budget plan affect the budget numbers or simply leave consumers less protected?",
+   "rewritten": true
+  },
+  "ex_90118_turn_6": {
+   "query": "Any idea if leaving out that deepfake and revenge porn law actually changed how much they planned to spend or regulate online stuff?",
+   "rewrite": "Did leaving out the deepfake and revenge porn law in Trump’s budget plan change the planned spending or regulation of online content?",
+   "rewritten": true
+  },
+  "ex_90118_turn_7": {
+   "query": "What actually happened with that China investment rule—did cutting it out save money, or just change how we handle investments?",
+   "rewrite": "What happened to the China investment rule—did removing it save money or just change how we regulate foreign investments?",
+   "rewritten": true
+  },
+  "ex_90118_turn_8": {
+   "query": "Did Trump’s version actually cut back on disaster relief money, or just shift where it was going?",
+   "rewrite": "Did Trump’s budget version cut back on disaster relief funding or simply redirect it to other areas?",
+   "rewritten": true
+  },
+  "ex_90118_turn_9": {
+   "query": "Any idea how much shorter the Trump version got, and which parts actually got trimmed down the most?",
+   "rewrite": "How much did the Trump version of the budget shorten, and which sections were cut the most?",
+   "rewritten": true
+  },
+  "ex_90118_turn_10": {
+   "query": "Why did they want to get rid of the debt ceiling for two years in Trump’s version anyway?",
+   "rewrite": "Why did Trump’s budget version propose removing the debt ceiling for two years?",
+   "rewritten": true
+  },
+  "ex_89978_turn_1": {
+   "query": "In trade and tariffs, how do companies decide whether to raise prices for customers or just take the hit themselves?",
+   "rewrite": "In trade and tariffs, how do companies decide whether to raise prices for customers or just take the hit themselves?",
+   "rewritten": false
+  },
+  "ex_89978_turn_2": {
+   "query": "Does the government actually end up making a lot more money from tariffs, or do higher prices for shoppers kind of cancel that out?",
+   "rewrite": "Do government tariffs generate significantly more revenue than the increase in consumer prices offsets?",
+   "rewritten": true
+  },
+  "ex_89978_turn_3": {
+   "query": "What actually happens when other countries hit back with their own tariffs—does that end up hurting our own companies too?",
+   "rewrite": "What happens when other countries impose retaliatory tariffs and how does that affect our own companies?",
+   "rewritten": true
+  },
+  "ex_89978_turn_4": {
+   "query": "I wonder if putting up tariffs actually helps local companies get stronger, or does it just keep out cheaper stuff for a while?",
+   "rewrite": "Do tariffs help local companies grow or just temporarily keep out cheaper imported goods?",
+   "rewritten": true
+  },
+  "ex_89909_turn_1": {
+   "query": "In open borders discussions, how do people suggest balancing tourism benefits with protecting small places from being overwhelmed?",
+   "rewrite": "In open borders discussions, how do people suggest balancing tourism benefits with protecting small places from being overwhelmed?",
+   "rewritten": false
+  },
+  "ex_89909_turn_2": {
+   "query": "Have any open borders supporters talked about other ways to control visitor numbers, besides just raising fees or taxes?",
+   "rewrite": "What other methods do open borders advocates propose to control visitor numbers besides raising fees or taxes?",
+   "rewritten": true
+  },
+  "ex_89909_turn_3": {
+   "query": "Is there any downside to those kinds of limits, like do they ever backfire or cause new problems?",
+   "rewrite": "What are the potential downsides or unintended consequences of limiting tourism through measures like moratoriums on vacation rentals or caps on short-term rentals?",
+   "rewritten": true
+  },
+  "ex_89752_turn_1": {
+   "query": "In US presidential elections, when would officials actually block a former two-term president from getting on the ballot for a third run?",
+   "rewrite": "In US presidential elections, when would officials actually block a former two-term president from getting on the ballot for a third run?",
+   "rewritten": false
+  },
+  "ex_89752_turn_2": {
+   "query": "What if the electors just go ahead and vote for someone who’s not allowed—does anything actually happen to them?",
+   "rewrite": "What happens if presidential electors vote for a candidate who is not eligible due to term limits?",
+   "rewritten": true
+  },
+  "ex_89752_turn_3": {
+   "query": "Has Congress ever actually tried to get rid of the 22nd Amendment because of something like this?",
+   "rewrite": "Has Congress ever attempted to repeal or eliminate the 22nd Amendment due to concerns about former two-term presidents running for a third term?",
+   "rewritten": true
+  },
+  "ex_89752_turn_4": {
+   "query": "Would courts ever actually step in on their own to stop someone from running again, or does someone have to sue first?",
+   "rewrite": "Would U.S. courts ever step in on their own to block a former two-term president from running for a third term, or is a lawsuit required to challenge their eligibility?",
+   "rewritten": true
+  },
+  "ex_89752_turn_5": {
+   "query": "Has anything that’s happened in other countries with term limits ever changed how the US thinks about this stuff?",
+   "rewrite": "How do other countries' experiences with term limits influence U.S. presidential term limit policies?",
+   "rewritten": true
+  },
+  "ex_89752_turn_6": {
+   "query": "If it actually got that far, how quickly would the Supreme Court have to make a call on it?",
+   "rewrite": "How quickly would the Supreme Court have to act if a challenge to a former two-term president running again were filed?",
+   "rewritten": true
+  },
+  "ex_89185_turn_1": {
+   "query": "In the 2023-24 Lebanon-Israel clashes, why did Samir Geagea want Hezbollah to pull back and have the Lebanese army take over the border?",
+   "rewrite": "In the 2023-24 Lebanon-Israel clashes, why did Samir Geagea want Hezbollah to pull back and have the Lebanese army take over the border?",
+   "rewritten": false
+  },
+  "ex_89185_turn_2": {
+   "query": "Did Bassil ever talk about how dangerous it could get for Lebanon if Hezbollah went beyond just defending?",
+   "rewrite": "What did Bassil say about the risks for Lebanon if Hezbollah exceeds its role of just defending?",
+   "rewritten": true
+  },
+  "ex_89185_turn_3": {
+   "query": "Has anyone actually brought up UN Resolution 1701 when saying only the Lebanese army should be on the border?",
+   "rewrite": "Has anyone brought up UN Resolution 1701 in support of having only the Lebanese army on the border?",
+   "rewritten": true
+  },
+  "ex_89185_turn_4": {
+   "query": "Did any of them actually point to specific ways Hezbollah’s actions could backfire on Lebanon itself?",
+   "rewrite": "Did Samir Geagea, Gebran Bassil, or the Kataeb party identify specific ways Hezbollah's actions could backfire on Lebanon's stability, economy, or national security during the 2023-24 clashes?",
+   "rewritten": true
+  },
+  "ex_89185_turn_5": {
+   "query": "I'm curious, did Sunni leaders actually back the Christian parties on this, or did they take a different line?",
+   "rewrite": "Did Sunni leaders support the Christian parties' call for the Lebanese army to take over the border or did they take a different stance during the 2023-24 Lebanon-Israel clashes?",
+   "rewritten": true
+  },
+  "ex_89185_turn_6": {
+   "query": "Did Jumblatt actually warn more about Israel trying to stir up trouble inside Lebanon than about Hezbollah’s actions?",
+   "rewrite": "Did Amin Jumblatt warn more about Israel trying to stir up trouble inside Lebanon than about Hezbollah's actions?",
+   "rewritten": true
+  },
+  "ex_89185_turn_7": {
+   "query": "How did they explain why the army wasn’t stepping in to stop Hezbollah, anyway?",
+   "rewrite": "What were the reasons given for why the Lebanese army didn't step in to stop Hezbollah during the 2023-24 Lebanon-Israel clashes?",
+   "rewritten": true
+  },
+  "ex_89185_turn_8": {
+   "query": "Is that why they were so quick to back the idea of bringing in the army with international support?",
+   "rewrite": "Why were Lebanese leaders so quick to support bringing in the Lebanese army to take over the border with international support, given that the army lacks the power and independence to act independently?",
+   "rewritten": true
+  },
+  "ex_89185_turn_9": {
+   "query": "What did Berri actually say about Lebanon sticking with Iran’s side or letting Hezbollah keep up those attacks?",
+   "rewrite": "What did Berri say about Lebanon choosing to align with Iran or allowing Hezbollah to continue its border attacks?",
+   "rewritten": true
+  },
+  "ex_89068_turn_1": {
+   "query": "Regarding France's new government, did Macron pick Barnier as prime minister with Le Pen's input or to win her support?",
+   "rewrite": "Regarding France's new government, did Macron pick Barnier as prime minister with Le Pen's input or to win her support?",
+   "rewritten": false
+  },
+  "ex_89068_turn_2": {
+   "query": "Has Barnier actually said anything about tightening immigration rules yet, or is it still up in the air?",
+   "rewrite": "Has French Prime Minister Barnier commented on plans to tighten immigration rules?",
+   "rewritten": true
+  },
+  "ex_89068_turn_3": {
+   "query": "Any idea if they actually offered cabinet spots to anyone from the New Popular Front, or were they just left out entirely?",
+   "rewrite": "Did France's new government under Barnier offer cabinet spots to any members of the New Popular Front or were they completely left out?",
+   "rewritten": true
+  },
+  "ex_89068_turn_4": {
+   "query": "Have they actually announced anything that lines up with what Le Pen’s party wants yet?",
+   "rewrite": "Has France's new government under Barnier announced any policies or actions that align with Le Pen's party's key demands, particularly on immigration and border control?",
+   "rewritten": true
+  },
+  "ex_88912_turn_1": {
+   "query": "In An Dream Dearg’s symbol, how does the red background show anger about things like the Líofa funding cuts?",
+   "rewrite": "In An Dream Dearg’s symbol, how does the red background show anger about things like the Líofa funding cuts?",
+   "rewritten": false
+  },
+  "ex_88912_turn_2": {
+   "query": "How come Líofa went with a gold ring instead of the red circle? Does that change what they’re trying to say?",
+   "rewrite": "Why did Líofa choose a gold ring instead of a red circle in their symbol, and how does this change the message they are conveying?",
+   "rewritten": true
+  },
+  "ex_88912_turn_3": {
+   "query": "Has the way those Fáinne groups faded in and out changed how people see or use these ring symbols now?",
+   "rewrite": "How has the rise and decline of Fáinne groups affected the current perception and use of gold ring symbols in Irish language advocacy?",
+   "rewritten": true
+  },
+  "ex_88912_turn_4": {
+   "query": "Did those early Fáinne groups kind of set the stage for using rings as Irish language symbols?",
+   "rewrite": "Did the early Fáinne groups lay the foundation for using rings as symbols in the Irish language movement?",
+   "rewritten": true
+  },
+  "ex_88849_turn_1": {
+   "query": "In judicial independence, how can constant public criticism from politicians actually end up making it harder for judges to stay impartial?",
+   "rewrite": "In judicial independence, how can constant public criticism from politicians actually end up making it harder for judges to stay impartial?",
+   "rewritten": false
+  },
+  "ex_88849_turn_2": {
+   "query": "Is it that when politicians attack judges, people start doubting the whole court system, even if the judges themselves don't change?",
+   "rewrite": "How does political attacks on judges lead to public doubt in the entire court system even when individual judges remain impartial?",
+   "rewritten": true
+  },
+  "ex_88849_turn_3": {
+   "query": "Is there a big difference between criticizing a judge’s decisions and attacking their character, or does it all feel the same to them?",
+   "rewrite": "What is the difference between criticizing a judge's decisions and attacking their character, and how do these approaches affect judicial independence and public trust?",
+   "rewritten": true
+  },
+  "ex_88849_turn_4": {
+   "query": "What happened in Poland when politicians started going after judges—could something like that actually happen here too?",
+   "rewrite": "What happened in Poland when politicians targeted judges and could a similar situation occur in other countries?",
+   "rewritten": true
+  },
+  "ex_88849_turn_5": {
+   "query": "I wonder if seeing those headlines everywhere makes judges feel like the whole country’s watching their every move?",
+   "rewrite": "How does constant media coverage and public scrutiny of judges affect their sense of being watched by the entire country and impact judicial independence?",
+   "rewritten": true
+  },
+  "ex_88849_turn_6": {
+   "query": "What actually happens to the rule of law if judges aren’t shielded from political attacks like that?",
+   "rewrite": "What happens to the rule of law when judges are not shielded from political attacks?",
+   "rewritten": true
+  },
+  "ex_88698_turn_1": {
+   "query": "In the Golan Heights, why have many Druze residents been hesitant to apply for Israeli citizenship since Israel took control?",
+   "rewrite": "In the Golan Heights, why have many Druze residents been hesitant to apply for Israeli citizenship since Israel took control?",
+   "rewritten": false
+  },
+  "ex_88698_turn_2": {
+   "query": "Is that low turnout mostly about politics, or does it say something deeper about how they see themselves?",
+   "rewrite": "What deeper cultural and identity factors beyond politics explain the low Druze turnout in applying for Israeli citizenship in the Golan Heights?",
+   "rewritten": true
+  },
+  "ex_88698_turn_3": {
+   "query": "Has the war in Syria made it harder for people there to keep in touch with family or traditions across the border?",
+   "rewrite": "How has the war in Syria affected Druze families' ability to maintain connections with relatives and cultural traditions across the border in the Golan Heights?",
+   "rewritten": true
+  },
+  "ex_34806_turn_1": {
+   "query": "In wound healing, how does SerpinB3 actually help the body repair tissue?",
+   "rewrite": "In wound healing, how does SerpinB3 actually help the body repair tissue?",
+   "rewritten": false
+  },
+  "ex_34806_turn_2": {
+   "query": "Is that how cancer cells end up spreading—by taking advantage of what SerpinB3 does during wound repair?",
+   "rewrite": "How do cancer cells exploit SerpinB3's role in wound healing to spread?",
+   "rewritten": true
+  },
+  "ex_34806_turn_3": {
+   "query": "I'm curious—how did they first figure out SerpinB3 was linked to cancer before knowing it helped with wound healing?",
+   "rewrite": "How was SerpinB3's link to cancer discovered before its role in wound healing was identified?",
+   "rewritten": true
+  },
+  "ex_34806_turn_4": {
+   "query": "What happens if doctors just go by high SerpinB3 levels—could that lead to mistakes?",
+   "rewrite": "What are the potential mistakes doctors might make if they only rely on high SerpinB3 levels as a biomarker in clinical practice?",
+   "rewritten": true
+  },
+  "ex_34806_turn_5": {
+   "query": "Is it actually safe to boost SerpinB3 to heal tough wounds, or could that backfire somehow?",
+   "rewrite": "Is it safe to boost SerpinB3 levels to heal tough wounds, or could this promote cancer progression due to its role in both tissue repair and cancer invasion?",
+   "rewritten": true
+  },
+  "ex_34806_turn_6": {
+   "query": "Why does having more SerpinB3 in cancer make tissues stop working right and let cells grow out of control?",
+   "rewrite": "How does increased SerpinB3 levels in cancer contribute to tissue dysfunction and uncontrolled cell growth?",
+   "rewritten": true
+  },
+  "ex_34806_turn_7": {
+   "query": "Has our view of what SerpinB3 does changed a lot over the years?",
+   "rewrite": "How has the understanding of SerpinB3's role in the body evolved over time?",
+   "rewritten": true
+  },
+  "ex_34806_turn_8": {
+   "query": "What actually tells the cells to make more SerpinB3 when tissue gets hurt?",
+   "rewrite": "What signals trigger cells to produce more SerpinB3 when tissue is injured?",
+   "rewritten": true
+  },
+  "ex_34748_turn_1": {
+   "query": "In food labeling, how do they figure out calorie counts if our bodies can't use all the energy in food?",
+   "rewrite": "In food labeling, how do they figure out calorie counts if our bodies can't use all the energy in food?",
+   "rewritten": false
+  },
+  "ex_34748_turn_2": {
+   "query": "Is it just too hard to get exact numbers for every single food?",
+   "rewrite": "Is it too difficult to get exact calorie counts for every single food item due to variations in absorption and digestion?",
+   "rewritten": true
+  },
+  "ex_34748_turn_3": {
+   "query": "Oh, and is that why fiber doesn’t count toward calories on labels?",
+   "rewrite": "Why doesn't fiber count toward calories on food labels?",
+   "rewritten": true
+  },
+  "ex_34748_turn_4": {
+   "query": "What’s different when they use CO2 measurements instead of just burning the food in a lab?",
+   "rewrite": "How do CO2 measurements differ from traditional lab burning methods in determining food calorie counts?",
+   "rewritten": true
+  },
+  "ex_34748_turn_5": {
+   "query": "Is that why they check what's left in our waste after eating, to see how much energy we actually kept?",
+   "rewrite": "Why do food scientists measure waste after eating to determine how much energy the body actually absorbs?",
+   "rewritten": true
+  },
+  "ex_34748_turn_6": {
+   "query": "How did Atwater actually figure out which calories our bodies could use versus what just passes through?",
+   "rewrite": "How did Atwater determine which calories the human body can absorb and use versus those that pass through undigested?",
+   "rewritten": true
+  },
+  "ex_34748_turn_7": {
+   "query": "What makes some nutrients get absorbed better than others, anyway?",
+   "rewrite": "What factors make some nutrients more easily absorbed by the body than others?",
+   "rewritten": true
+  },
+  "ex_34711_turn_1": {
+   "query": "In medical terminology, how do differences between cause and disease process affect whether something is called a disease or just a syndrome?",
+   "rewrite": "In medical terminology, how do differences between cause and disease process affect whether something is called a disease or just a syndrome?",
+   "rewritten": false
+  },
+  "ex_34711_turn_2": {
+   "query": "Are there any examples where something’s called a disease even though doctors still don’t know what causes it?",
+   "rewrite": "Examples of diseases where the cause is still unknown despite being classified as diseases in medical terminology",
+   "rewritten": true
+  },
+  "ex_34711_turn_3": {
+   "query": "Then why do we still call it AIDS if we know exactly what causes it?",
+   "rewrite": "Why is AIDS still called a disease when we know the exact cause of it?",
+   "rewritten": true
+  },
+  "ex_34711_turn_4": {
+   "query": "Why do some things keep the 'syndrome' label even after we know what causes them?",
+   "rewrite": "Why do some conditions retain the 'syndrome' label even after the underlying cause is identified?",
+   "rewritten": true
+  },
+  "ex_34711_turn_5": {
+   "query": "I wonder if doctors ever worry about being too strict with those definitions when they’re talking to each other?",
+   "rewrite": "Do doctors worry about being too strict with disease versus syndrome definitions in medical practice?",
+   "rewritten": true
+  },
+  "ex_34711_turn_6": {
+   "query": "How does calling something a syndrome instead of a disease actually change how doctors treat or diagnose it?",
+   "rewrite": "How does labeling a condition as a syndrome instead of a disease impact doctors' treatment and diagnostic approaches?",
+   "rewritten": true
+  },
+  "ex_34698_turn_1": {
+   "query": "In respiratory acidosis, why does adding more CO₂ make blood more acidic even though it also creates more bicarbonate?",
+   "rewrite": "In respiratory acidosis, why does adding more CO₂ make blood more acidic even though it also creates more bicarbonate?",
+   "rewritten": false
+  },
+  "ex_34698_turn_2": {
+   "query": "Is it because our blood pH is so much higher than the pKa that the buffer can't keep up when CO₂ rises?",
+   "rewrite": "Why can't the blood buffer system keep up with the increase in CO₂ when blood pH is much higher than the pKa?",
+   "rewritten": true
+  },
+  "ex_34698_turn_3": {
+   "query": "But why doesn’t the extra bicarbonate just cancel out the extra acid that’s made?",
+   "rewrite": "Why doesn't the extra bicarbonate produced when CO₂ increases cancel out the extra hydrogen ions that make blood more acidic?",
+   "rewritten": true
+  },
+  "ex_34490_turn_1": {
+   "query": "In wound healing, does letting a scab dry out help or slow down the growth of new skin cells?",
+   "rewrite": "In wound healing, does letting a scab dry out help or slow down the growth of new skin cells?",
+   "rewritten": false
+  },
+  "ex_34490_turn_2": {
+   "query": "Did that old study with pigs actually show wounds healed faster when they stayed moist?",
+   "rewrite": "Did the old pig study show that wounds healed faster when kept moist?",
+   "rewritten": true
+  },
+  "ex_34490_turn_3": {
+   "query": "Is there something about those first few hours after a cut that makes moisture extra important?",
+   "rewrite": "Why is moisture especially important in the first few hours after a cut during wound healing?",
+   "rewritten": true
+  },
+  "ex_34490_turn_4": {
+   "query": "What about stopping bleeding—does keeping it moist or dry make a difference there too?",
+   "rewrite": "Does keeping a wound moist or dry make a difference in stopping bleeding?",
+   "rewritten": true
+  },
+  "ex_34468_turn_1": {
+   "query": "In medical AI, who actually said that AI will be the stethoscope of the 21st century—Eric Topol or Bertalan Meskó?",
+   "rewrite": "In medical AI, who actually said that AI will be the stethoscope of the 21st century—Eric Topol or Bertalan Meskó?",
+   "rewritten": false
+  },
+  "ex_34468_turn_2": {
+   "query": "Did Topol ever actually say that exact phrase in any of his papers, or is that just something people think he said?",
+   "rewrite": "Did Eric Topol ever say that AI will be the stethoscope of the 21st century in any of his published papers?",
+   "rewritten": true
+  },
+  "ex_34468_turn_3": {
+   "query": "Any idea where that exact quote first showed up, and who actually said it?",
+   "rewrite": "Where did the quote \"AI will be the stethoscope of the 21st century\" first appear and who actually said it?",
+   "rewritten": true
+  },
+  "ex_34467_turn_1": {
+   "query": "In infectious diseases, how do we decide if bacteria are deadlier than other germs—does it depend more on death rates or total impact?",
+   "rewrite": "In infectious diseases, how do we decide if bacteria are deadlier than other germs—does it depend more on death rates or total impact?",
+   "rewritten": false
+  },
+  "ex_34467_turn_2": {
+   "query": "Is it that people with weaker immune systems just have a harder time fighting off bacteria than viruses?",
+   "rewrite": "Are bacteria harder for people with weaker immune systems to fight off than viruses?",
+   "rewritten": true
+  },
+  "ex_34467_turn_3": {
+   "query": "Is it that older people are just more likely to get really sick from bacteria than from other germs?",
+   "rewrite": "Are older people more likely to get severely sick from bacteria compared to viruses or other germs?",
+   "rewritten": true
+  },
+  "ex_34404_turn_1": {
+   "query": "In oral rehydration, how does having both glucose and sodium together help the body absorb sodium better during diarrhoea?",
+   "rewrite": "In oral rehydration, how does having both glucose and sodium together help the body absorb sodium better during diarrhoea?",
+   "rewritten": false
+  },
+  "ex_34404_turn_2": {
+   "query": "But what happens with potassium if someone just uses the homemade salt and sugar mix for a long time?",
+   "rewrite": "What happens to potassium levels when someone uses a homemade salt and sugar mix for an extended period during diarrhea?",
+   "rewritten": true
+  },
+  "ex_34404_turn_3": {
+   "query": "Is there a difference in how fast the body can fix potassium levels if you use those foods or commercial ORS?",
+   "rewrite": "How quickly does the body restore potassium levels when using potassium-rich foods versus commercial oral rehydration solution?",
+   "rewritten": true
+  },
+  "ex_34390_turn_1": {
+   "query": "In radon exposure, how much does lung cancer risk go up for non-smokers with each 100 Bq/m³ increase per year?",
+   "rewrite": "In radon exposure, how much does lung cancer risk go up for non-smokers with each 100 Bq/m³ increase per year?",
+   "rewritten": false
+  },
+  "ex_34390_turn_2": {
+   "query": "Is the risk way higher if someone smokes and lives with a lot of radon, or does it just add up?",
+   "rewrite": "How does smoking affect lung cancer risk when combined with high radon exposure?",
+   "rewritten": true
+  },
+  "ex_34390_turn_3": {
+   "query": "And does it change things if you look at risk over your whole life instead of just one year?",
+   "rewrite": "How does lifelong radon exposure affect lung cancer risk in non-smokers and smokers compared to annual exposure?",
+   "rewritten": true
+  },
+  "ex_34390_turn_4": {
+   "query": "What would the numbers look like for never-smokers at something like 4 or 10 pCi/L?",
+   "rewrite": "What are the lung cancer risk numbers for never-smokers at 4 or 10 pCi/L radon exposure over a lifetime?",
+   "rewritten": true
+  },
+  "ex_34390_turn_5": {
+   "query": "I wonder if the DNA damage from radon just keeps building up, or does it ever level off at higher exposures?",
+   "rewrite": "Does DNA damage from radon exposure accumulate over time or level off at higher concentrations?",
+   "rewritten": true
+  },
+  "ex_34390_turn_6": {
+   "query": "When someone gets lung cancer from radon, are they still counted in the risk stats after that?",
+   "rewrite": "Does lung cancer incidence from radon exposure get excluded from risk statistics after a person is diagnosed with the disease?",
+   "rewritten": true
+  },
+  "ex_34390_turn_7": {
+   "query": "Why do experts say there’s no totally safe amount of radon, even at really low levels?",
+   "rewrite": "Why do experts say there's no totally safe level of radon exposure, even at very low concentrations?",
+   "rewritten": true
+  },
+  "ex_34368_turn_1": {
+   "query": "In strep throat treatment, how does adding clavulanic acid to amoxicillin help, and why isn’t it always needed for strep infections?",
+   "rewrite": "In strep throat treatment, how does adding clavulanic acid to amoxicillin help, and why isn’t it always needed for strep infections?",
+   "rewritten": false
+  },
+  "ex_34368_turn_2": {
+   "query": "Why would a doctor use Augmentin for strep if the bacteria don’t make beta-lactamase?",
+   "rewrite": "Why would a doctor use Augmentin for strep throat when the bacteria don’t produce beta-lactamase?",
+   "rewritten": true
+  },
+  "ex_34368_turn_3": {
+   "query": "Is it harder for antibiotics to reach all the strep hiding deep in your tonsils?",
+   "rewrite": "Why is it harder for antibiotics to reach strep bacteria hiding deep in the tonsils?",
+   "rewritten": true
+  },
+  "ex_34368_turn_4": {
+   "query": "I wonder if other bacteria in your throat can actually shield strep from antibiotics?",
+   "rewrite": "Can other bacteria in the throat shield strep from antibiotics?",
+   "rewritten": true
+  },
+  "ex_34368_turn_5": {
+   "query": "Then if the strep’s actually gone, where does a new infection usually come from?",
+   "rewrite": "Where does a new strep throat infection typically come from after the original infection has been fully treated?",
+   "rewritten": true
+  },
+  "ex_34368_turn_6": {
+   "query": "Is it possible those other bacteria can actually make Augmentin less effective against strep, even though strep itself doesn’t make beta-lactamase?",
+   "rewrite": "Can other throat bacteria make Augmentin less effective against strep even though strep itself doesn’t produce beta-lactamase?",
+   "rewritten": true
+  },
+  "ex_34368_turn_7": {
+   "query": "If a few strep bacteria stick around after antibiotics, can you still pass it to someone else even if you feel fine?",
+   "rewrite": "Can you still transmit strep bacteria to others after antibiotics if a few bacteria remain and you feel fine?",
+   "rewritten": true
+  },
+  "ex_34233_turn_1": {
+   "query": "In sunglasses testing, does shading just one eye really let you notice differences in brightness, or do your pupils adjust together anyway?",
+   "rewrite": "In sunglasses testing, does shading just one eye really let you notice differences in brightness, or do your pupils adjust together anyway?",
+   "rewritten": false
+  },
+  "ex_34233_turn_2": {
+   "query": "Does the way your pupils react in those first few seconds make it harder to really compare the two eyes?",
+   "rewrite": "How do pupil reactions in the first few seconds affect the ability to compare brightness between two eyes in sunglasses testing?",
+   "rewritten": true
+  },
+  "ex_34233_turn_3": {
+   "query": "I’m curious—if only one eye’s under a tinted lens, does it actually adapt differently, or do both kind of change together?",
+   "rewrite": "Does one eye adapting under a tinted lens differ from the other eye, or do both eyes adjust together in response to light?",
+   "rewritten": true
+  },
+  "ex_34186_turn_1": {
+   "query": "In follicular lymphoma, does the 24-month POD24 period start when treatment begins or after it ends?",
+   "rewrite": "In follicular lymphoma, does the 24-month POD24 period start when treatment begins or after it ends?",
+   "rewritten": false
+  },
+  "ex_34186_turn_2": {
+   "query": "And when they decide someone’s progressed, is that just based on scans or does it depend on symptoms too?",
+   "rewrite": "In follicular lymphoma, what criteria are used to determine disease progression—specifically, does it rely only on scans or also include symptoms?",
+   "rewritten": true
+  },
+  "ex_34186_turn_3": {
+   "query": "Is it always the very first day of chemo that they count from, or can that change between studies?",
+   "rewrite": "Does the 24-month POD24 period in follicular lymphoma always start on the first day of chemotherapy, or can the starting date vary between clinical studies?",
+   "rewritten": true
+  },
+  "ex_34072_turn_1": {
+   "query": "In plasmapheresis, how much medication actually gets removed from your blood, and why isn’t it all taken out at once?",
+   "rewrite": "In plasmapheresis, how much medication actually gets removed from your blood, and why isn’t it all taken out at once?",
+   "rewritten": false
+  },
+  "ex_34072_turn_2": {
+   "query": "Does it matter if a drug sticks to plasma proteins or not?",
+   "rewrite": "Does it matter if a drug sticks to plasma proteins during plasmapheresis?",
+   "rewritten": true
+  },
+  "ex_34072_turn_3": {
+   "query": "Are there certain meds doctors have to watch extra closely during plasmapheresis because they get cleared out more?",
+   "rewrite": "Which medications require special monitoring during plasmapheresis because they are cleared out more efficiently by the procedure?",
+   "rewritten": true
+  },
+  "ex_34072_turn_4": {
+   "query": "Why doesn’t much propranolol get pulled out even if they swap a lot of plasma?",
+   "rewrite": "Why doesn't much propranolol get removed during plasmapheresis despite high plasma exchange?",
+   "rewritten": true
+  },
+  "ex_34072_turn_5": {
+   "query": "I’m curious—if they only exchange part of your plasma, does that actually make a big dent in your overall med levels?",
+   "rewrite": "How does exchanging only a portion of plasma affect overall medication levels in the body?",
+   "rewritten": true
+  },
+  "ex_33988_turn_1": {
+   "query": "In genetics, how does the amount of shared DNA between the kids of identical twins reflect how similar their parents’ DNA was?",
+   "rewrite": "In genetics, how does the amount of shared DNA between the kids of identical twins reflect how similar their parents’ DNA was?",
+   "rewritten": false
+  },
+  "ex_33988_turn_2": {
+   "query": "Could one identical twin get breast cancer young even if neither has the BRCA gene?",
+   "rewrite": "Can an identical twin develop breast cancer at a young age even if neither twin has the BRCA gene?",
+   "rewritten": true
+  },
+  "ex_33988_turn_3": {
+   "query": "Is it possible for a BRCA mutation to just pop up in one twin after they're born?",
+   "rewrite": "Can a BRCA mutation appear suddenly in one identical twin after birth?",
+   "rewritten": true
+  },
+  "ex_33988_turn_4": {
+   "query": "Would that mean having the BRCA gene isn't always enough to actually cause cancer?",
+   "rewrite": "Can having the BRCA gene alone be enough to cause cancer, or are other factors like epigenetic changes necessary?",
+   "rewritten": true
+  },
+  "ex_33988_turn_5": {
+   "query": "Is that much shared DNA really only possible if their moms were identical twins?",
+   "rewrite": "Is the high amount of shared DNA between kids of identical twins solely possible because their mothers were identical twins?",
+   "rewritten": true
+  },
+  "ex_33937_turn_1": {
+   "query": "In patient history, how do doctors use the term 'polyuria' to describe someone's symptoms?",
+   "rewrite": "In patient history, how do doctors use the term 'polyuria' to describe someone's symptoms?",
+   "rewritten": false
+  },
+  "ex_33937_turn_2": {
+   "query": "Is that why people on diuretics pee so much, or is it a different kind of thing than regular polyuria?",
+   "rewrite": "Is polyuria in people on diuretics considered the same as regular polyuria or is it a different condition?",
+   "rewritten": true
+  },
+  "ex_33937_turn_3": {
+   "query": "I wonder if that’s why people mix up polyuria and diuresis—are they basically describing the same thing most of the time?",
+   "rewrite": "Are polyuria and diuresis essentially describing the same thing in medical terms?",
+   "rewritten": true
+  },
+  "ex_33937_turn_4": {
+   "query": "When doctors talk to patients, do they actually use 'diuresis,' or is that more of a medical term for notes?",
+   "rewrite": "Do doctors use the term \"diuresis\" when talking to patients, or is it primarily a medical term used in clinical notes?",
+   "rewritten": true
+  },
+  "ex_33937_turn_5": {
+   "query": "Does that mean every time someone has polyuria, it’s because of solute diuresis, or are there other reasons too?",
+   "rewrite": "Are there other causes of polyuria besides solute diuresis?",
+   "rewritten": true
+  },
+  "ex_33863_turn_1": {
+   "query": "In body sensation, why can we feel things on our skin so easily but not what's happening inside our organs?",
+   "rewrite": "In body sensation, why can we feel things on our skin so easily but not what's happening inside our organs?",
+   "rewritten": false
+  },
+  "ex_33863_turn_2": {
+   "query": "Is the kind of info our brain gets from inside our body totally different from what it gets from touch?",
+   "rewrite": "How does the information the brain receives from internal organs differ from the information it receives from touch?",
+   "rewritten": true
+  },
+  "ex_33863_turn_3": {
+   "query": "How come our organs ended up with so few nerve endings compared to our skin?",
+   "rewrite": "Why do human organs have so few nerve endings compared to the skin?",
+   "rewritten": true
+  },
+  "ex_33847_turn_1": {
+   "query": "In 19th-century medicine, why was 'uterine disease' often used to explain mental health issues in women?",
+   "rewrite": "In 19th-century medicine, why was 'uterine disease' often used to explain mental health issues in women?",
+   "rewritten": false
+  },
+  "ex_33847_turn_2": {
+   "query": "Would that have meant a lot of women got labeled with 'uterine disease' even if their main issues weren’t gynecological?",
+   "rewrite": "Were many women in the 19th century labeled with uterine disease even when their primary symptoms were not gynecological?",
+   "rewritten": true
+  },
+  "ex_33847_turn_3": {
+   "query": "Did those old Greek or Egyptian ideas about the uterus kind of set the stage for doctors using terms like 'uterine disease' for so much stuff later on?",
+   "rewrite": "How did ancient Greek and Egyptian beliefs about the uterus influence 19th-century medical practices in labeling mental health issues in women as 'uterine disease'?",
+   "rewritten": true
+  },
+  "ex_33847_turn_4": {
+   "query": "I'm curious—did doctors actually argue much about whether problems with the uterus could make women insane, or was it just accepted?",
+   "rewrite": "Did 19th-century doctors debate whether uterine problems could cause insanity, or was the link between uterine disease and mental illness simply accepted without question?",
+   "rewritten": true
+  },
+  "ex_33847_turn_5": {
+   "query": "I’m curious—did putting ‘uterine disease’ as a reason for locking women up kind of blur the line between mental and physical illness back then?",
+   "rewrite": "Did the use of 'uterine disease' as a justification for locking women up blur the line between mental and physical illness in 19th-century medicine?",
+   "rewritten": true
+  },
+  "ex_33847_turn_6": {
+   "query": "I wonder if there was any real way they told the difference between actual physical problems and mental ones back then?",
+   "rewrite": "How did 19th-century doctors distinguish between actual physical illnesses and mental health issues in women, especially when both were often attributed to uterine disease?",
+   "rewritten": true
+  },
+  "ex_33847_turn_7": {
+   "query": "Is that why ideas about women’s symptoms being ‘all in their heads’ stuck around so long in places like that hospital?",
+   "rewrite": "Why did the idea that women's symptoms were 'all in their heads' persist so long in 19th-century hospitals despite the medical belief that mental issues were caused by uterine disease?",
+   "rewritten": true
+  },
+  "ex_33847_turn_8": {
+   "query": "Do you think the way doctors were trained back then made them more likely to see women’s mental issues as just ‘uterine disease’?",
+   "rewrite": "How was medical training in the 19th century influenced by beliefs about the uterus to lead doctors to attribute women's mental health issues to uterine disease?",
+   "rewritten": true
+  },
+  "ex_33799_turn_1": {
+   "query": "In thymus transplantation, how do a recipient's T cells learn to develop properly inside a donor thymus?",
+   "rewrite": "In thymus transplantation, how do a recipient's T cells learn to develop properly inside a donor thymus?",
+   "rewritten": false
+  },
+  "ex_33799_turn_2": {
+   "query": "Do recipient dendritic cells actually make their way into the donor thymus and help show the new T cells what 'self' looks like?",
+   "rewrite": "Do recipient dendritic cells enter the donor thymus after a thymus transplant and present self-antigens to help T cells learn what 'self' looks like?",
+   "rewritten": true
+  },
+  "ex_33799_turn_3": {
+   "query": "Is it possible that having donor mTECs in the new thymus could miss some of the recipient’s unique self-antigens?",
+   "rewrite": "Could donor medullary thymic epithelial cells (donor mTECs) in a transplanted thymus fail to present the recipient's unique self-antigens, leading to incomplete central tolerance?",
+   "rewritten": true
+  },
+  "ex_33799_turn_4": {
+   "query": "Have doctors actually seen a lot of autoimmune issues pop up after these transplants, or is it pretty rare?",
+   "rewrite": "How common are autoimmune issues after thymus transplantation?",
+   "rewritten": true
+  },
+  "ex_33799_turn_5": {
+   "query": "What happens if those donor thymus cells stick around long-term—does that mess with how the immune system reacts to donor stuff later?",
+   "rewrite": "What happens if donor thymus cells persist long-term and how does that affect the immune system's response to donor antigens?",
+   "rewritten": true
+  },
+  "ex_33799_turn_6": {
+   "query": "I wonder, what makes the new T cells end up matching the recipient’s MHC instead of the donor’s after the transplant?",
+   "rewrite": "What factors cause new T cells to recognize and match the recipient's MHC instead of the donor's MHC after thymus transplantation?",
+   "rewritten": true
+  },
+  "ex_33729_turn_1": {
+   "query": "Regarding Typhim Vi, is it a live vaccine or an inactivated one, and how is it usually given?",
+   "rewrite": "Regarding Typhim Vi, is it a live vaccine or an inactivated one, and how is it usually given?",
+   "rewritten": false
+  },
+  "ex_33729_turn_2": {
+   "query": "Just to be sure, there aren’t any live bacteria in Typhim Vi at all, right?",
+   "rewrite": "Are there any live bacteria in Typhim Vi?",
+   "rewritten": true
+  },
+  "ex_33729_turn_3": {
+   "query": "What’s different about how Typhim Vi actually gets your immune system to respond compared to a live vaccine?",
+   "rewrite": "How does Typhim Vi stimulate the immune system differently than a live vaccine?",
+   "rewritten": true
+  },
+  "ex_33729_turn_4": {
+   "query": "What exactly from the typhoid bacteria do they use in Typhim Vi to make it work as an inactivated shot?",
+   "rewrite": "What specific parts of the typhoid bacteria does Typhim Vi use to trigger an immune response in the inactivated vaccine?",
+   "rewritten": true
+  },
+  "ex_33725_turn_1": {
+   "query": "In lipid panels, how does only getting a single blood test result affect how we understand someone's cholesterol and triglyceride levels?",
+   "rewrite": "In lipid panels, how does only getting a single blood test result affect how we understand someone's cholesterol and triglyceride levels?",
+   "rewritten": false
+  },
+  "ex_33725_turn_2": {
+   "query": "Is it possible for someone to have plaque in their arteries even if their lipid panel looks normal?",
+   "rewrite": "Can someone have arterial plaque even with normal lipid panel results?",
+   "rewritten": true
+  },
+  "ex_33725_turn_3": {
+   "query": "I wonder, can a normal lipid panel miss early artery problems if someone’s lifestyle isn’t that healthy?",
+   "rewrite": "Can a normal lipid panel miss early artery problems in people with unhealthy lifestyles?",
+   "rewritten": true
+  },
+  "ex_32591_turn_1": {
+   "query": "In STD transmission, how likely is it to get chlamydia or gonorrhoea from receiving oral sex compared to insertive anal sex?",
+   "rewrite": "In STD transmission, how likely is it to get chlamydia or gonorrhoea from receiving oral sex compared to insertive anal sex?",
+   "rewritten": false
+  },
+  "ex_32591_turn_2": {
+   "query": "I’m curious—do people who mostly have oral sex end up with fewer STIs overall than those who mostly have anal sex?",
+   "rewrite": "Comparison of STI prevalence between individuals who primarily have oral sex versus those who primarily have anal sex",
+   "rewritten": true
+  },
+  "ex_32591_turn_3": {
+   "query": "Do you know how likely it is to get things like herpes or syphilis from giving versus getting oral sex?",
+   "rewrite": "What is the likelihood of getting herpes or syphilis from giving versus receiving oral sex?",
+   "rewritten": true
+  },
+  "ex_32591_turn_4": {
+   "query": "Any idea how risky it is to catch HIV from just one time going down on someone who has it?",
+   "rewrite": "How risky is it to catch HIV from one instance of receiving oral sex from someone who has HIV?",
+   "rewritten": true
+  },
+  "ex_32583_turn_1": {
+   "query": "In health economics, how does an extra 11 QALYs from an intervention help us understand what the ICER is really telling us?",
+   "rewrite": "In health economics, how does an extra 11 QALYs from an intervention help us understand what the ICER is really telling us?",
+   "rewritten": false
+  },
+  "ex_32583_turn_2": {
+   "query": "Why is it always shown as dollars per QALY, and what does that actually tell us when picking between treatments?",
+   "rewrite": "Why is the ICER always expressed in dollars per QALY and what does it actually indicate when evaluating treatment choices?",
+   "rewritten": true
+  },
+  "ex_32583_turn_3": {
+   "query": "Is $66,000 per QALY considered a good deal, or does it mean the intervention actually costs more than it saves?",
+   "rewrite": "Is $66,000 per QALY considered a cost-effective intervention, or does it indicate that the treatment costs more than it saves in health economics?",
+   "rewritten": true
+  },
+  "ex_32545_turn_1": {
+   "query": "In pancreatitis, how does the way pancreatic lipase breaks down saturated versus unsaturated fats affect inflammation?",
+   "rewrite": "In pancreatitis, how does the way pancreatic lipase breaks down saturated versus unsaturated fats affect inflammation?",
+   "rewritten": false
+  },
+  "ex_32545_turn_2": {
+   "query": "Is it just in pancreatitis that unsaturated fats act this way, or do they cause inflammation in other situations too?",
+   "rewrite": "Do unsaturated fats cause inflammation in conditions other than pancreatitis?",
+   "rewritten": true
+  },
+  "ex_32545_turn_3": {
+   "query": "Would having more unsaturated fat in your body make pancreatitis worse for people who are overweight?",
+   "rewrite": "Does a higher intake of unsaturated fats worsen pancreatitis in overweight individuals?",
+   "rewritten": true
+  },
+  "ex_32545_turn_4": {
+   "query": "Why do the broken-down unsaturated fats hurt the acinar cells, but the fats in their original form don’t seem to?",
+   "rewrite": "Why do broken-down unsaturated fats harm acinar cells while intact unsaturated fats do not?",
+   "rewritten": true
+  },
+  "ex_32545_turn_5": {
+   "query": "Is there a big difference between how monounsaturated and polyunsaturated fats affect inflammation in different situations?",
+   "rewrite": "How do monounsaturated and polyunsaturated fats differ in their effects on inflammation across various health conditions?",
+   "rewritten": true
+  },
+  "ex_32545_turn_6": {
+   "query": "I wonder how doctors are supposed to balance that when giving diet advice to most people?",
+   "rewrite": "How do doctors balance the inflammatory effects of polyunsaturated versus monounsaturated fats when giving general diet advice to healthy people?",
+   "rewritten": true
+  },
+  "ex_32545_turn_7": {
+   "query": "Is it that unsaturated fats act totally differently in the pancreas than they do in the rest of the body?",
+   "rewrite": "How do monounsaturated and polyunsaturated fats affect inflammation differently in the pancreas compared to the rest of the body?",
+   "rewritten": true
+  },
+  "ex_32541_turn_1": {
+   "query": "In blood testing, do finger prick iron results really differ from those taken from a vein, and could that explain odd hand-to-hand differences?",
+   "rewrite": "In blood testing, do finger prick iron results really differ from those taken from a vein, and could that explain odd hand-to-hand differences?",
+   "rewritten": false
+  },
+  "ex_32541_turn_2": {
+   "query": "What else can make readings from different fingers or hands come out so different like that?",
+   "rewrite": "What factors can cause significant differences in blood test readings between different fingers or hands?",
+   "rewritten": true
+  },
+  "ex_32541_turn_3": {
+   "query": "Is that just because the first test was unusually low, so the next one is more likely to be normal?",
+   "rewrite": "Why might a fingerprick iron test show a low result on the first drop but a more normal result on a subsequent drop?",
+   "rewritten": true
+  },
+  "ex_32541_turn_4": {
+   "query": "Has anyone actually studied whether your dominant hand really gives higher readings, or is that more of a myth?",
+   "rewrite": "Has anyone studied whether dominant hand fingerprick blood tests give higher iron readings or if this is just a myth?",
+   "rewritten": true
+  },
+  "ex_32541_turn_5": {
+   "query": "Could the kind of machine they use for the test actually make a big difference in the results?",
+   "rewrite": "Does the type of blood testing machine affect fingerprick iron test results?",
+   "rewritten": true
+  },
+  "ex_32524_turn_1": {
+   "query": "In intraventricular catheter placement, how much brain tissue is actually damaged and does this usually affect brain function?",
+   "rewrite": "In intraventricular catheter placement, how much brain tissue is actually damaged and does this usually affect brain function?",
+   "rewritten": false
+  },
+  "ex_32524_turn_2": {
+   "query": "Any idea how often those really big bleeds happen compared to the smaller ones?",
+   "rewrite": "How common are large bleeds compared to smaller bleeds during intraventricular catheter placement?",
+   "rewritten": true
+  },
+  "ex_32524_turn_3": {
+   "query": "Is there a real chance someone’s personality or behavior could change if the catheter goes through the frontal lobe?",
+   "rewrite": "What is the risk of personality or behavior changes if an intraventricular catheter is placed through the frontal lobe?",
+   "rewritten": true
+  },
+  "ex_32516_turn_1": {
+   "query": "In teixobactin development, how does having an unusual amino acid make it harder to produce for human trials?",
+   "rewrite": "In teixobactin development, how does having an unusual amino acid make it harder to produce for human trials?",
+   "rewritten": false
+  },
+  "ex_32516_turn_2": {
+   "query": "Is it just too expensive to make enough teixobactin for big human trials right now?",
+   "rewrite": "Why is it too expensive to produce enough teixobactin with its unusual amino acid l-allo-enduracididine for large-scale human trials?",
+   "rewritten": true
+  },
+  "ex_32516_turn_3": {
+   "query": "I wonder if making easier versions of teixobactin is helping them get closer to actually starting human trials?",
+   "rewrite": "Are simplified versions of teixobactin helping advance its development toward starting human trials?",
+   "rewritten": true
+  },
+  "ex_32516_turn_4": {
+   "query": "Are there extra safety checks or quality tests teixobactin has to pass before they can even try it in people?",
+   "rewrite": "What safety checks and quality tests does teixobactin have to pass before entering human trials?",
+   "rewritten": true
+  },
+  "ex_32466_turn_1": {
+   "query": "In drug addiction, why do some people who use meth or heroin end up with sores on their faces?",
+   "rewrite": "In drug addiction, why do some people who use meth or heroin end up with sores on their faces?",
+   "rewritten": false
+  },
+  "ex_32466_turn_2": {
+   "query": "Is it really just that feeling on their skin that makes people start picking at their faces like that?",
+   "rewrite": "What causes the itching and crawling sensation on the skin that leads people to pick at their faces when using meth or heroin?",
+   "rewritten": true
+  },
+  "ex_32466_turn_3": {
+   "query": "What actually causes the itching if they're not injecting anywhere near their face?",
+   "rewrite": "What causes the intense itching and formication sensation in meth users when they're not injecting near their face?",
+   "rewritten": true
+  },
+  "ex_32466_turn_4": {
+   "query": "Is there a reason why the face, like around the nose and cheeks, seems to get itchier than other spots?",
+   "rewrite": "Why does the face, especially around the nose and cheeks, tend to be itchier than other body parts when using drugs like heroin or meth?",
+   "rewritten": true
+  },
+  "ex_32431_turn_1": {
+   "query": "In heart rate changes, how quickly does your pulse go up when a healthy person stands up, and how long does it stay elevated?",
+   "rewrite": "In heart rate changes, how quickly does your pulse go up when a healthy person stands up, and how long does it stay elevated?",
+   "rewritten": false
+  },
+  "ex_32431_turn_2": {
+   "query": "Why does your body even need to adjust your heart rate when you stand up?",
+   "rewrite": "Why does the body need to adjust heart rate when standing up?",
+   "rewritten": true
+  },
+  "ex_32431_turn_3": {
+   "query": "Is it those sensors in your blood vessels that trigger the heart rate jump when you stand up?",
+   "rewrite": "Do blood vessel sensors trigger the heart rate increase when a person stands up?",
+   "rewritten": true
+  },
+  "ex_32427_turn_1": {
+   "query": "In medical ethics, how do doctors handle situations where the law asks them to do something that might not help their patient?",
+   "rewrite": "In medical ethics, how do doctors handle situations where the law asks them to do something that might not help their patient?",
+   "rewritten": false
+  },
+  "ex_32427_turn_2": {
+   "query": "Is the idea that telling the police about gunshot wounds could actually stop more harm from happening?",
+   "rewrite": "Can reporting gunshot wounds to the police help prevent further harm to victims?",
+   "rewritten": true
+  },
+  "ex_32427_turn_3": {
+   "query": "What happens if a patient really objects to something like a blood test—do doctors ever push back against those laws?",
+   "rewrite": "What happens if a patient objects to a blood test do doctors have the right to push back against legal requirements that conflict with medical ethics?",
+   "rewritten": true
+  },
+  "ex_32427_turn_4": {
+   "query": "Could a blood test ever actually help someone by proving they weren’t over the limit?",
+   "rewrite": "Can a blood test help prove someone wasn’t over the legal limit for alcohol or drugs?",
+   "rewritten": true
+  },
+  "ex_32347_turn_1": {
+   "query": "In distilled water safety, why can getting it in your eyes be irritating, and is that different from regular tap water?",
+   "rewrite": "In distilled water safety, why can getting it in your eyes be irritating, and is that different from regular tap water?",
+   "rewritten": false
+  },
+  "ex_32347_turn_2": {
+   "query": "Is that why they always say to use saline instead of just plain water for eye washes?",
+   "rewrite": "Why is saline preferred over plain water for eye washes?",
+   "rewritten": true
+  },
+  "ex_32347_turn_3": {
+   "query": "Why bother rinsing your eyes if distilled water isn’t actually dangerous?",
+   "rewrite": "Why is it important to rinse your eyes with saline instead of distilled water if distilled water isn't considered dangerous?",
+   "rewritten": true
+  },
+  "ex_32169_turn_1": {
+   "query": "In diving injuries, why doesn't water get sucked into a diver's veins even though they're under a lot of pressure?",
+   "rewrite": "In diving injuries, why doesn't water get sucked into a diver's veins even though they're under a lot of pressure?",
+   "rewritten": false
+  },
+  "ex_32169_turn_2": {
+   "query": "Oh, so does the pressure inside your veins just go up along with everything else when you're deep underwater?",
+   "rewrite": "Does the pressure inside veins increase equally with depth when a diver goes underwater?",
+   "rewritten": true
+  },
+  "ex_32169_turn_3": {
+   "query": "Wait, does it matter that gases in your blood can be compressed but the liquid part can’t?",
+   "rewrite": "Does it matter that gases in the blood can be compressed but the liquid part cannot under high water pressure during diving?",
+   "rewritten": true
+  }
+ }
+}
