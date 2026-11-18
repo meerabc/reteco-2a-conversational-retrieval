@@ -134,9 +134,32 @@ Findings:
 
 Depth: reranking only the top K=50 of dense with history keeps recall .8606 and oracle .8801 (macro, pooled), against .9335 and .9429 at K=100. K=50 was chosen before running any reranker to halve the cost. Evidence: results/headroom_k50.txt, results/headroom_k30.txt.
 
-## 7. Open research items
-- Reranking of the dense +history top 100 with Qwen3-Reranker-0.6B; larger reranker if it helps.
-- Weighted fusion tuned on train only; rewriting for BM25 (rewrites already exist).
-- Ablation table (BM25, dense, hybrid, rewriting, reranking) with per-domain and turn-depth analysis and failure analysis.
+## 7. Reranking with Qwen3-Reranker-0.6B
+Setup: Qwen/Qwen3-Reranker-0.6B (Apache-2.0), fp16 on a T4. The model gets the model-card instruction ("Given a web search query, retrieve relevant passages that answer the query"), the query (current question plus "Conversation History:" plus history, as in the +history baseline) and one document cut to its first 512 tokens. The score is the "yes" logit minus the "no" logit. Candidates are the top 50 of dense retrieval with history; reranked documents are written in strictly decreasing score order, with ties broken by the dense order, never by document ID. No training and no prompt tuning: the instruction is the model-card default, and K = 50 was chosen from recall and oracle values (section 6) before any reranker score existed. A 10-turn timing test on drones used probability scoring; the logit difference replaced it because probabilities saturate. Evidence: `notebooks/06_reranking.ipynb`, `screenshots/06a_rerank_train.png`, `screenshots/06b_rerank_dev_pooled.png`, `results/rerank_k50/scores_*.json`.
+
+Macro nDCG@10 over four domains, reranked minus dense with history (95% cluster-bootstrap CI):
+
+| Split | Dense +history | Reranked | Difference |
+|---|---|---|---|
+| Train | .4230 | .5015 | +.0785 [+.042, +.115] |
+| Dev | .3456 | .4240 | +.0783 [+.030, +.126] |
+| Pooled | .4026 | .4812 | +.0786 [+.049, +.108] |
+
+Pooled per-domain differences: drones +.0875 [+.028, +.144]; law +.0782 [+.020, +.136]; politics +.0069 [-.052, +.063]; medicalsciences +.1417 [+.080, +.203].
+
+Findings:
+- TESTED: reranking the top 50 of dense with history improves macro nDCG@10 by about .079 on train, dev and pooled data, and all three intervals exclude 0.
+- TESTED: the gain is not distinguishable from zero in politics on any view. Drones, law and medicalsciences are positive on pooled data. On dev alone only medicalsciences excludes 0 (11 to 15 conversations per domain).
+- TESTED: ties among reranker scores do not matter. About one duplicate score pair per topic; reversing the tie order changes the train macro by -.0010.
+- MEASURED: at K = 50 the oracle is .8801, so the reranker closes roughly a sixth of the gap between the dense score and the ceiling.
+- CONSISTENT WITH: medicalsciences gains most because a cross-encoder reads the long history better than a single vector; politics gains least because dense was already strongest there. Neither is tested.
+- Cost: about 12 pairs per second on a T4 (train 28,300 pairs in 2,305 s), roughly 4 seconds per query for 50 candidates.
+- Limits: one reranker (0.6B), one instruction text, K = 50 only. Documents beyond rank 50 are never reranked.
+
+## 8. Open research items
+- Larger reranker (Qwen3-Reranker-4B) if the compute fits.
+- Rewriting for BM25 (rewrites exist); weighted fusion tuned on train only.
+- Per-domain and turn-depth analysis and failure analysis of the reranked system.
+- Ablation table (BM25, dense, hybrid, rewriting, reranking).
 - Registration for the January 2027 evaluation phase.
 - Rule for the final report: every number must be copied from a committed result file.
