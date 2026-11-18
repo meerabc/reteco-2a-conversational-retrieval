@@ -1,4 +1,5 @@
 import math
+import sys
 from pathlib import Path
 
 from score import load_qrels, load_run
@@ -7,7 +8,7 @@ ROOT = Path(__file__).resolve().parent
 DATA = ROOT / "reteco_data" / "track2_recor"
 DOMAINS = ["drones", "law", "politics", "medicalsciences"]
 SYSTEMS = ["bm25", "dense", "hybrid_k60"]
-
+K = int(sys.argv[1]) if len(sys.argv) > 1 else 100
 
 def run_path(system, domain, tag, split):
     if system == "bm25":
@@ -26,7 +27,7 @@ def topic_stats(run_file, qrels_file):
     qrels, run = load_qrels(qrels_file), load_run(run_file)
     recall, actual, oracle = [], [], []
     for topic, relevant in qrels.items():
-        ranked = sorted(run.get(topic, []), key=lambda x: (x[1], x[0]), reverse=True)[:100]
+        ranked = sorted(run.get(topic, []), key=lambda x: (x[1], x[0]), reverse=True)[:K]
         docs = [d for d, _ in ranked]
         found = sum(d in relevant for d in docs)
         ideal = ideal_dcg(min(len(relevant), 10))

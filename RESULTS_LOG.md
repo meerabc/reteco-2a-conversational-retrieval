@@ -132,6 +132,8 @@ Findings:
 - Measured: pasted history raises dense recall@100 from .7567 to .9335.
 - Hybrid has slightly lower recall and oracle than dense alone, so dense with history is used as the candidate list for reranking.
 
+Depth: reranking only the top K=50 of dense with history keeps recall .8606 and oracle .8801 (macro, pooled), against .9335 and .9429 at K=100. K=50 was chosen before running any reranker to halve the cost. Evidence: results/headroom_k50.txt, results/headroom_k30.txt.
+
 ## 7. Open research items
 - Reranking of the dense +history top 100 with Qwen3-Reranker-0.6B; larger reranker if it helps.
 - Weighted fusion tuned on train only; rewriting for BM25 (rewrites already exist).
