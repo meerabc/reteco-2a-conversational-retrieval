@@ -154,10 +154,30 @@ Findings:
 - MEASURED: at K = 50 the oracle is .8801, so the reranker closes roughly a sixth of the gap between the dense score and the ceiling.
 - CONSISTENT WITH: medicalsciences gains most because a cross-encoder reads the long history better than a single vector; politics gains least because dense was already strongest there. Neither is tested.
 - Cost: about 12 pairs per second on a T4 (train 28,300 pairs in 2,305 s), roughly 4 seconds per query for 50 candidates.
-- Limits: one reranker (0.6B), one instruction text, K = 50 only. Documents beyond rank 50 are never reranked.
+- Limits: 0.6B reranker on train, dev and pooled data (a 4B comparison on dev only, section 7b), one instruction text, K = 50 only. Documents beyond rank 50 are never reranked.
+
+## 7b. Larger reranker on dev (Qwen3-Reranker-4B)
+Same procedure as section 7 (same instruction text, K = 50, dense +history candidates, yes-minus-no logit, ties in dense order), run on the dev split only, because a train run was estimated at about 3 hours on a free GPU (Kaggle, one of two T4s, batch size 8, fp16, 8.0 GB after loading). 0.6B remained the main system: it was chosen before any 4B score existed. Evidence: `notebooks/07_rerank_4b_kaggle.ipynb`, `screenshots/07a_rerank4b_dev_results.png`, `results/rerank4b_k50/scores_*_dev.json`.
+
+Dev nDCG@10 (11 to 15 conversations per domain):
+
+| Domain | Dense +history | 0.6B | 4B |
+|---|---|---|---|
+| drones | .2552 | .3348 | .2894 |
+| law | .3249 | .4122 | .4523 |
+| politics | .4563 | .4742 | .5412 |
+| medicalsciences | .3462 | .4748 | .4515 |
+| Macro | .3456 | .4240 | .4336 |
+
+Paired differences, 95% cluster-bootstrap CI (macro): 4B minus dense +.0880 [+.033, +.139]; 4B minus 0.6B +.0096 [-.035, +.054]; 0.6B minus dense +.0783 [+.030, +.126]. Per-domain 4B minus 0.6B: drones -.045, law +.040, politics +.067, medicalsciences -.023, all intervals containing 0.
+
+Findings:
+- TESTED: 4B improves on dense with history on dev (interval excludes 0), as 0.6B does.
+- TESTED: 4B and 0.6B are not distinguishable on dev (macro difference +.0096, interval contains 0). Per-domain differences change sign and are within noise.
+- MEASURED: 4B took 3,414 s for 10,100 pairs (about 3.0 pairs per second), roughly 4.5 times slower than 0.6B (761 s on a Colab T4 with batch size 32). The platforms and batch sizes differed, so the ratio is approximate.
+- Not tested: whether 4B helps in politics on train and pooled data; 4B on train was not run because of the compute cost.
 
 ## 8. Open research items
-- Larger reranker (Qwen3-Reranker-4B) if the compute fits.
 - Rewriting for BM25 (rewrites exist); weighted fusion tuned on train only.
 - Per-domain and turn-depth analysis and failure analysis of the reranked system.
 - Ablation table (BM25, dense, hybrid, rewriting, reranking).
