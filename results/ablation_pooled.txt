@@ -1,0 +1,45 @@
+﻿Cluster bootstrap: 10000 resamples, seed 0, conversations resampled within each domain
+
+=== TURN ONLY (train+dev) ===
+domain                 bm25      dense     hybrid
+drones               0.1479     0.2214     0.2029
+law                  0.1076     0.2426     0.2109
+politics             0.1585     0.3179     0.2704
+medicalsciences      0.1183     0.3287     0.2165
+MACRO                0.1331     0.2777     0.2252
+
+Paired differences (left minus right), 95% cluster-bootstrap CI
+domain                                      dense-bm25                          hybrid-dense
+drones                   [+0.0138, +0.1343] excludes 0         [-0.0717, +0.0315] contains 0
+law                      [+0.0820, +0.1924] excludes 0         [-0.0693, +0.0046] contains 0
+politics                 [+0.1098, +0.2104] excludes 0         [-0.0897, -0.0082] excludes 0
+medicalsciences          [+0.1597, +0.2639] excludes 0         [-0.1449, -0.0793] excludes 0
+MACRO                    [+0.1167, +0.1729] excludes 0         [-0.0734, -0.0319] excludes 0
+
+=== +HISTORY (train+dev) ===
+domain                 bm25      dense     hybrid   reranked
+drones               0.3107     0.3317     0.3644     0.4192
+law                  0.2926     0.3769     0.3608     0.4551
+politics             0.4118     0.5126     0.4706     0.5195
+medicalsciences      0.2138     0.3892     0.3150     0.5309
+MACRO                0.3072     0.4026     0.3777     0.4812
+
+Paired differences (left minus right), 95% cluster-bootstrap CI
+domain                                      dense-bm25                          hybrid-dense                        reranked-dense                         reranked-bm25
+drones                   [-0.0397, +0.0804] contains 0         [-0.0010, +0.0651] contains 0         [+0.0282, +0.1435] excludes 0         [+0.0385, +0.1749] excludes 0
+law                      [+0.0113, +0.1579] excludes 0         [-0.0609, +0.0315] contains 0         [+0.0197, +0.1359] excludes 0         [+0.0751, +0.2433] excludes 0
+politics                 [+0.0486, +0.1513] excludes 0         [-0.0776, -0.0086] excludes 0         [-0.0520, +0.0628] contains 0         [+0.0369, +0.1773] excludes 0
+medicalsciences          [+0.1184, +0.2369] excludes 0         [-0.1259, -0.0243] excludes 0         [+0.0802, +0.2025] excludes 0         [+0.2360, +0.3966] excludes 0
+MACRO                    [+0.0646, +0.1261] excludes 0         [-0.0459, -0.0043] excludes 0         [+0.0486, +0.1084] excludes 0         [+0.1346, +0.2108] excludes 0
+
+Self-check (tolerance 0.0005; 0.002 for CI bounds)
+history bm25: 0.3072 expected 0.3072 - MATCH
+history dense: 0.4026 expected 0.4026 - MATCH
+history hybrid: 0.3777 expected 0.3777 - MATCH
+history reranked: 0.4812 expected 0.4812 - MATCH
+history reranked minus dense: 0.0786 expected 0.0786 - MATCH
+history reranked-dense CI lower: 0.0486 expected 0.0490 - MATCH
+history reranked-dense CI upper: 0.1084 expected 0.1080 - MATCH
+turn-only bm25: 0.1331 expected 0.1331 - MATCH
+turn-only dense: 0.2777 expected 0.2777 - MATCH
+turn-only hybrid: 0.2252 expected 0.2252 - MATCH
