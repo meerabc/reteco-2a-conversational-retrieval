@@ -177,9 +177,14 @@ Findings:
 - MEASURED: 4B took 3,414 s for 10,100 pairs (about 3.0 pairs per second), roughly 4.5 times slower than 0.6B (761 s on a Colab T4 with batch size 32). The platforms and batch sizes differed, so the ratio is approximate.
 - Not tested: whether 4B helps in politics on train and pooled data; 4B on train was not run because of the compute cost.
 
-## 8. Open research items
+## 8. Final pooled ablation
+All systems scored together on the same resampled conversations (pooled train and dev, 10,000 resamples, seed 0). Evidence: `make_ablation.py`, `results/ablation_pooled.txt`, `screenshots/08_ablation_pooled.png`.
+- Macro nDCG@10 with history: BM25 .3072, dense .4026, hybrid k=60 .3777, dense plus rerank 0.6B .4812. Turn only: BM25 .1331, dense .2777, hybrid .2252.
+- TESTED: reranked minus dense +.0786 [+.0486, +.1084]; reranked minus BM25 +.1740 [+.1346, +.2108], excluding 0 in all four domains. In politics, reranked minus dense contains 0 [-.0520, +.0628].
+- Intervals in this file differ from earlier files in the third decimal because the random stream is consumed in a different order; no conclusion changes. Drones BM25 with history is .3107 here and .3106 in the early drones screenshot (rounding in the fourth decimal).
+
+## 9. Not done (future work)
 - Rewriting for BM25 (rewrites exist); weighted fusion tuned on train only.
 - Per-domain and turn-depth analysis and failure analysis of the reranked system.
-- Ablation table (BM25, dense, hybrid, rewriting, reranking).
 - Registration for the January 2027 evaluation phase.
-- Rule for the final report: every number must be copied from a committed result file.
+- Working rule: every number in a report must be copied from a committed result file.
